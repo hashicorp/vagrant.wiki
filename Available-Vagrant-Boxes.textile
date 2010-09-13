@@ -23,3 +23,9 @@ h3. Lucid Beta 2
 
 h3. Lucid 64bit
 <pre>"http://files.vagrantup.com/lucid64.box":http://files.vagrantup.com/lucid64.box</pre>
+
+h3. Lucid 64bit w Chef 0.8.0
+<pre>"http://s3.lds.li/vagrant/lucid64.box":http://s3.lds.li/vagrant/lucid64.box</pre>
+
+h3. Lucid 32bit w Chef 0.8.0
+<pre>"http://s3.lds.li/vagrant/lucid32.box":http://s3.lds.li/vagrant/lucid32.box</pre>
