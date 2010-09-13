@@ -31,3 +31,17 @@ h4. Lucid 32bit w Chef 0.8.0
 
 h4. Lucid 64bit w Chef 0.8.0
 <pre>"http://s3.lds.li/vagrant/lucid64.box":http://s3.lds.li/vagrant/lucid64.box</pre>
+
+h4. Lucid 32bit w Chef 0.9.6
+* Isolated ruby (in /opt/chef) to prevent any conflicts and keep chef self contained
+* dhcp client config tweak to hopefully prevent connection timeouts and speed up initial connection
+* all packages updated as of 3 July 10
+* *Note - file is ~750mb - not sure why* . Previous have been ~350mb, this was built with the same method. To be investigated
+<pre>"http://s3.lds.li/vagrant/lucid32v2.box":http://s3.lds.li/vagrant/lucid32v2.box</pre>
+
+h4. Lucid 64bit w Chef 0.9.6
+ Isolated ruby (in /opt/chef) to prevent any conflicts and keep chef self contained
+* dhcp client config tweak to hopefully prevent connection timeouts and speed up initial connection
+* all packages updated as of 3 July 10
+* *Note - file is ~750mb - not sure why* . Previous have been ~350mb, this was built with the same method. To be investigated
+<pre>"http://s3.lds.li/vagrant/lucid64v2.box":http://s3.lds.li/vagrant/lucid64v2.box</pre>
