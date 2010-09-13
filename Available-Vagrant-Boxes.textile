@@ -1,0 +1,25 @@
+h2. Adding Boxes
+
+Feel free to add yours but under the contributed boxes section, not the official boxes section unless you have approval from the creators of Vagrant.
+
+h2. Official Boxes
+
+h3. Base Box
+<pre>"http://files.vagrantup.com/base.box":http://files.vagrantup.com/base.box</pre>
+
+h3. Getting Started
+<pre>"http://files.vagrantup.com/getting_started.box":http://files.vagrantup.com/getting_started.box</pre>
+
+h2. Contributed Boxes
+
+h3. Debian Lenny 32bit
+<pre>"http://files.vagrantup.com/contrib/debian_lenny.box":http://files.vagrantup.com/contrib/debian_lenny.box</pre>
+
+h3. Karmic
+<pre>"http://files.vagrantup.com/contrib/karmic.box":http://files.vagrantup.com/contrib/karmic.box</pre>
+
+h3. Lucid Beta 2
+<pre>"http://files.vagrantup.com/contrib/lucid_beta2.box":http://files.vagrantup.com/contrib/lucid_beta2.box</pre>
+
+h3. Lucid 64bit
+<pre>"http://files.vagrantup.com/lucid64.box":http://files.vagrantup.com/lucid64.box</pre>
