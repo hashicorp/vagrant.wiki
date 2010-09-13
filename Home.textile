@@ -1,1 +1,3 @@
-Welcome to the hobo wiki!
+Welcome to the Vagrant wiki!
+
+"http://vagrantup.com":http://vagrantup.com
