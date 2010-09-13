@@ -18,14 +18,16 @@ h3. Debian Lenny 32bit
 h3. Karmic
 <pre>"http://files.vagrantup.com/contrib/karmic.box":http://files.vagrantup.com/contrib/karmic.box</pre>
 
-h3. Lucid Beta 2
+h3. Lucid Boxes
+
+h4. Lucid Beta 2
 <pre>"http://files.vagrantup.com/contrib/lucid_beta2.box":http://files.vagrantup.com/contrib/lucid_beta2.box</pre>
 
-h3. Lucid 64bit
+h4. Lucid 64bit
 <pre>"http://files.vagrantup.com/lucid64.box":http://files.vagrantup.com/lucid64.box</pre>
 
-h3. Lucid 64bit w Chef 0.8.0
-<pre>"http://s3.lds.li/vagrant/lucid64.box":http://s3.lds.li/vagrant/lucid64.box</pre>
-
-h3. Lucid 32bit w Chef 0.8.0
+h4. Lucid 32bit w Chef 0.8.0
 <pre>"http://s3.lds.li/vagrant/lucid32.box":http://s3.lds.li/vagrant/lucid32.box</pre>
+
+h4. Lucid 64bit w Chef 0.8.0
+<pre>"http://s3.lds.li/vagrant/lucid64.box":http://s3.lds.li/vagrant/lucid64.box</pre>
