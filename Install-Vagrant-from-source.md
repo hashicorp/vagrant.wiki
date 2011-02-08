@@ -4,7 +4,7 @@ Clone the git repository out into any directory.
 
     git clone https://github.com/mitchellh/vagrant.git
 
-Then, install the gem (sudo may not be needed for the first command).
+Then, install the gem.
 
     sudo bundle install
     sudo rake install
