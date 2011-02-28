@@ -6,10 +6,12 @@ Clone the git repository out into any directory.
 
 Then, install the gem.
 
-    sudo bundle install
+    bundle install
     sudo rake install
 
-Any previously installed version of Vagrant will be kept, while the one you just installed becomes active. When you want to switch back to the previously installed version, simply uninstall the development version.
+The dev version will now become the active Vagrant version.
+
+If you want to switch back to the previously active version, simply uninstall the dev version.
 
     gem uninstall vagrant
 
