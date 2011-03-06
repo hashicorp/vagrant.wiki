@@ -23,6 +23,9 @@ h3. Lucid Boxes
 h4. Lucid Beta 2
 <pre>"http://files.vagrantup.com/contrib/lucid_beta2.box":http://files.vagrantup.com/contrib/lucid_beta2.box</pre>
 
+h4. Lucid 32bit
+<pre>"http://files.vagrantup.com/lucid32.box":http://files.vagrantup.com/lucid32.box</pre>
+
 h4. Lucid 64bit
 <pre>"http://files.vagrantup.com/lucid64.box":http://files.vagrantup.com/lucid64.box</pre>
 
