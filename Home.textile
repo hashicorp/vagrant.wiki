@@ -4,4 +4,5 @@ Welcome to the Vagrant wiki!
 
 Pages:
 "Available Vagrant Boxes":https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Boxes
+"Available Vagrant Plugins":https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Plugins
 "Installing Vagrant from source":https://github.com/mitchellh/vagrant/wiki/Installing-Vagrant-from-source
