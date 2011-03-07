@@ -3,6 +3,6 @@ Welcome to the Vagrant wiki!
 "http://vagrantup.com":http://vagrantup.com
 
 Pages:
-"Available Vagrant Boxes":https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Boxes
+[[Available Vagrant Boxes]]
 [[Available Vagrant Plugins]]
-"Installing Vagrant from source":https://github.com/mitchellh/vagrant/wiki/Installing-Vagrant-from-source
+[[Installing Vagrant from source]]
