@@ -52,3 +52,11 @@ h4. Lucid 64bit w Chef 0.9.6
 h3. Centos
 
 <pre>"http://dl.dropbox.com/u/447700/centos55.box":http://dl.dropbox.com/u/447700/centos55.box</pre>
+
+h3. Gentoo
+
+h4. Gentoo 64 bit + vagrant 0.7 with 4.0.3 virtualbox guest additions
+ * installed puppet, no chef (sorry no ebuild)
+ * has the same problem as the lucid64 w chef 0.9.6 boxes, started with a 450mb box which grew to ~750mb reason unknown.
+
+<pre>"http://dl.dropbox.com/u/4270274/gentoo64-0.7.box":http://dl.dropbox.com/u/4270274/gentoo64-0.7.box</pre>
