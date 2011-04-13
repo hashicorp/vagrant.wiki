@@ -49,8 +49,7 @@ h4. Lucid 64bit w Chef 0.9.6
 * *Note - file is ~750mb - not sure why* . Previous have been ~350mb, this was built with the same method. To be investigated
 <pre>"http://s3.lds.li/vagrant/lucid64v2.box":http://s3.lds.li/vagrant/lucid64v2.box</pre>
 
-h3. Centos
-
+h3. CentOS
 <pre>"http://dl.dropbox.com/u/447700/centos55.box":http://dl.dropbox.com/u/447700/centos55.box</pre>
 
 h3. Gentoo
