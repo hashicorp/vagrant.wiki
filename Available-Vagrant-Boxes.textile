@@ -49,7 +49,12 @@ h4. Lucid 64bit w Chef 0.9.6
 * *Note - file is ~750mb - not sure why* . Previous have been ~350mb, this was built with the same method. To be investigated
 <pre>"http://s3.lds.li/vagrant/lucid64v2.box":http://s3.lds.li/vagrant/lucid64v2.box</pre>
 
-h3. CentOS
+h3. CentOS Boxes
+
+h4. CentOS 5.6, 32-bit - Puppet 2.6.7
+<pre>"http://dl.dropbox.com/u/1770699/centos_56_32.box":http://dl.dropbox.com/u/1770699/centos_56_32.box</pre>
+
+h4. CentOS 5.5, 32-bit - Puppet 0.25.5
 <pre>"http://dl.dropbox.com/u/447700/centos55.box":http://dl.dropbox.com/u/447700/centos55.box</pre>
 
 h3. Gentoo
