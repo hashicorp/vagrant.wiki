@@ -52,7 +52,7 @@ h4. Lucid 64bit w Chef 0.9.6
 h3. CentOS Boxes
 
 h4. CentOS 5.6, 32-bit - Puppet 2.6.7
-<pre>"http://dl.dropbox.com/u/1770699/centos_56_32.box":http://dl.dropbox.com/u/1770699/centos_56_32.box</pre>
+<pre>"http://yum.mnxsolutions.com/vagrant/centos_56_32.box":http://yum.mnxsolutions.com/vagrant/centos_56_32.box</pre>
 
 h4. CentOS 5.5, 32-bit - Puppet 0.25.5
 <pre>"http://dl.dropbox.com/u/447700/centos55.box":http://dl.dropbox.com/u/447700/centos55.box</pre>
