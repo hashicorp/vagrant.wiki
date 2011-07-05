@@ -4,62 +4,12 @@ Feel free to add yours but under the contributed boxes section, not the official
 
 h2. Official Boxes
 
-h3. Base Box
-<pre>"http://files.vagrantup.com/base.box":http://files.vagrantup.com/base.box</pre>
+h3. Ubuntu Lucid 32 Bit
+<pre>"http://files.vagrantup.com/base.box":http://files.vagrantup.com/lucid32.box</pre>
 
-h3. Getting Started
-<pre>"http://files.vagrantup.com/getting_started.box":http://files.vagrantup.com/getting_started.box</pre>
+h3. Ubuntu Lucid 64 Bit
+<pre>"http://files.vagrantup.com/base.box":http://files.vagrantup.com/lucid64.box</pre>
 
 h2. Contributed Boxes
 
-h3. Debian Lenny 32bit
-<pre>"http://files.vagrantup.com/contrib/debian_lenny.box":http://files.vagrantup.com/contrib/debian_lenny.box</pre>
-
-h3. Karmic
-<pre>"http://files.vagrantup.com/contrib/karmic.box":http://files.vagrantup.com/contrib/karmic.box</pre>
-
-h3. Lucid Boxes
-
-h4. Lucid Beta 2
-<pre>"http://files.vagrantup.com/contrib/lucid_beta2.box":http://files.vagrantup.com/contrib/lucid_beta2.box</pre>
-
-h4. Lucid 32bit
-<pre>"http://files.vagrantup.com/lucid32.box":http://files.vagrantup.com/lucid32.box</pre>
-
-h4. Lucid 64bit
-<pre>"http://files.vagrantup.com/lucid64.box":http://files.vagrantup.com/lucid64.box</pre>
-
-h4. Lucid 32bit w Chef 0.8.0
-<pre>"http://s3.lds.li/vagrant/lucid32.box":http://s3.lds.li/vagrant/lucid32.box</pre>
-
-h4. Lucid 64bit w Chef 0.8.0
-<pre>"http://s3.lds.li/vagrant/lucid64.box":http://s3.lds.li/vagrant/lucid64.box</pre>
-
-h4. Lucid 32bit w Chef 0.9.6
-* Isolated ruby (in /opt/chef) to prevent any conflicts and keep chef self contained
-* dhcp client config tweak to hopefully prevent connection timeouts and speed up initial connection
-* all packages updated as of 3 July 10
-* *Note - file is ~750mb - not sure why* . Previous have been ~350mb, this was built with the same method. To be investigated
-<pre>"http://s3.lds.li/vagrant/lucid32v2.box":http://s3.lds.li/vagrant/lucid32v2.box</pre>
-
-h4. Lucid 64bit w Chef 0.9.6
- Isolated ruby (in /opt/chef) to prevent any conflicts and keep chef self contained
-* dhcp client config tweak to hopefully prevent connection timeouts and speed up initial connection
-* all packages updated as of 3 July 10
-* *Note - file is ~750mb - not sure why* . Previous have been ~350mb, this was built with the same method. To be investigated
-<pre>"http://s3.lds.li/vagrant/lucid64v2.box":http://s3.lds.li/vagrant/lucid64v2.box</pre>
-
-h3. CentOS Boxes
-
-h4. CentOS 5.6, 32-bit - Puppet 2.6.7
-<pre>"http://yum.mnxsolutions.com/vagrant/centos_56_32.box":http://yum.mnxsolutions.com/vagrant/centos_56_32.box</pre>
-
-h4. CentOS 5.5, 32-bit - Puppet 0.25.5
-<pre>"http://dl.dropbox.com/u/447700/centos55.box":http://dl.dropbox.com/u/447700/centos55.box</pre>
-
-h3. Gentoo
-
-h4. Gentoo 64 bit + vagrant 0.7 with 4.0.3 virtualbox guest additions
- * installed puppet, no chef (sorry no ebuild)
- * has the same problem as the lucid64 w chef 0.9.6 boxes, started with a 450mb box which grew to ~750mb reason unknown.
-<pre>"http://dl.dropbox.com/u/4270274/gentoo64-0.7.box":http://dl.dropbox.com/u/4270274/gentoo64-0.7.box</pre>
+The best place to find contributed boxes is at [http://vagrantbox.es](http://vagrantbox.es).
