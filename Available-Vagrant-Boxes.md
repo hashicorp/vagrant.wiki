@@ -6,11 +6,11 @@ Feel free to add yours but under the contributed boxes section, not the official
 
 ### Ubuntu Lucid 32 Bit
 
-[http://files.vagrantup.com/base.box](http://files.vagrantup.com/lucid32.box)
+[http://files.vagrantup.com/lucid32.box](http://files.vagrantup.com/lucid32.box)
 
 ### Ubuntu Lucid 64 Bit
 
-[http://files.vagrantup.com/base.box](http://files.vagrantup.com/lucid64.box)
+[http://files.vagrantup.com/lucid64.box](http://files.vagrantup.com/lucid64.box)
 
 ## Contributed Boxes
 
