@@ -12,4 +12,4 @@ h3. Ubuntu Lucid 64 Bit
 
 h2. Contributed Boxes
 
-The best place to find contributed boxes is at [http://vagrantbox.es](http://vagrantbox.es).
+The best place to find contributed boxes is at (http://vagrantbox.es)[http://vagrantbox.es].
