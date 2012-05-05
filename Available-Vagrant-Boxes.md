@@ -12,6 +12,15 @@ Feel free to add yours but under the contributed boxes section, not the official
 
 [http://files.vagrantup.com/lucid64.box](http://files.vagrantup.com/lucid64.box)
 
+
+### Ubuntu Precise 32 Bit
+
+[http://files.vagrantup.com/precise32.box](http://files.vagrantup.com/precise32.box)
+
+### Ubuntu Precise 64 Bit
+
+[http://files.vagrantup.com/precise64.box](http://files.vagrantup.com/precise64.box)
+
 ## Contributed Boxes
 
 The best place to find contributed boxes is at [http://vagrantbox.es](http://vagrantbox.es).
