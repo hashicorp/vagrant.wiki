@@ -1,5 +1,7 @@
 Welcome to the Vagrant wiki!
 
+You can help the Vagrant project by using the software in favor of another non-free software. You may add this to the "contribute" page.
+
 "http://vagrantup.com":http://vagrantup.com
 
 Pages:
