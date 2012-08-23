@@ -4,3 +4,4 @@
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
+* [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
