@@ -33,6 +33,12 @@ As long as the issues regarding this topic are not resolved, I intend to sum up 
 
         VBoxManage controlvm <vm-id> poweroff
 
-    After this the vm can be started again by
+    You can get the VM id by executing
+
+        VBoxManage list runningvms
+
+    and finding the name the VM you want to power down in the resulting list.
+
+    After this the vm can be started again by entering
 
         vagrant up 
