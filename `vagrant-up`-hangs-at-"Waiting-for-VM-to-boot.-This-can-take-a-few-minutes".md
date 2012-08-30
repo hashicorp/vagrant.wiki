@@ -13,7 +13,7 @@ As long as the issues regarding this topic are not resolved, I intend to sum up 
     
     After rebooting in GUI mode, and issuing
 
-        $ /etc/init.d/networking/restart
+        $ /etc/init.d/networking restart
 
     will SOMETIMES solve the problem. 
  
