@@ -6,3 +6,4 @@
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
+* [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
