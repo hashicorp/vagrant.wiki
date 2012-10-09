@@ -1,5 +1,37 @@
 As long as the issues regarding this topic are not resolved, I intend to sum up some workarounds working for me.
 
+## UPDATE: Now found a reproducible workflow:
+
+- Host: Mac OS X Mountain Lion
+- Guest: Ubuntu 12.04 Server
+
+### Reproduce the issue
+- Power up a machine with one NAT and one Host-Only Network defined
+- Suspend the host machine (no matter if guest is suspended, haltet or even running)
+- Power up the host machine in another network environment
+- Now this issue occurs (vagrant up hands on waiting for vm to boot ...)
+
+### Resolve it
+- Power down the guest. 
+- Depending on the state of the guest, you probably will have to stop it by VBoxManage
+
+        $ VBoxManage controlvm <vmname> poweroff
+
+- Edit the machine through the VBox gui and disable all network interfaces, but the first (NAT) one
+- Now start the guest through VBox gui
+- The boot process will take a long time, because it hangs on "Waiting for network interfaces (...)"
+- Login to the machine 
+- Remove issued dhcp leases
+
+        $ sudo rm -Rf /var/lib/dhcp/*
+
+- Halt the machine
+
+        $ sudo halt
+
+- Reactivate previously disabled network interfaces
+- Power up the guest by vagrant
+
 ## This is a list of issues related to this topic:
 
 - [#391](https://github.com/mitchellh/vagrant/issues/391)
