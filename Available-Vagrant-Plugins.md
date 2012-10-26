@@ -7,3 +7,4 @@
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
+* [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
