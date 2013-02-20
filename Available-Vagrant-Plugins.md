@@ -9,3 +9,4 @@
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
+* [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
