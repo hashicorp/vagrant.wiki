@@ -10,3 +10,4 @@
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
+* [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
