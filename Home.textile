@@ -8,3 +8,4 @@ Pages:
 [[Available Vagrant Boxes]]
 [[Available Vagrant Plugins]]
 [[Installing Vagrant from source]]
+[[Plugin development]]
