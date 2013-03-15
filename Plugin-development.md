@@ -14,4 +14,6 @@ class MyPlugin < Vagrant.plugin(2)
 end
 ```
 
-The call to `name` will both name the plugin and register it with Vagrant's global plugin manager, activating any behavior the plugin provides.
+The call to `name` will both name the plugin and register it with Vagrant's global plugin manager.
+
+When a user runs `vagrant plugin install <YOUR_PLUGIN>`, your plugin gem is added to `~/.vagrant.d/plugins.json`. This file is checked when Vagrant runs to determine which plugins to activate.
