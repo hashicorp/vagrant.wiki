@@ -13,3 +13,4 @@
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
+* [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
