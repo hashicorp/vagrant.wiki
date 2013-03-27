@@ -1,4 +1,5 @@
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
+* [vagrant-berkshelf](https://github.com/RiotGames/berkshelf-vagrant)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
