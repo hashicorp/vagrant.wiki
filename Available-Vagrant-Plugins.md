@@ -16,3 +16,4 @@
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
+* [nugrant](https://github.com/maoueh/nugrant)
