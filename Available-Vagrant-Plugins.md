@@ -17,3 +17,4 @@
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
 * [nugrant](https://github.com/maoueh/nugrant)
+* [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
