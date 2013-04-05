@@ -13,6 +13,7 @@
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
+* [vagrant-rsync](https://github.com/cromulus/vagrant-rsync)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
