@@ -7,6 +7,7 @@
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-librarian](https://github.com/thegcat/vagrant-librarian)
+* [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
