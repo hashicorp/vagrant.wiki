@@ -23,3 +23,4 @@
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
 * [nugrant](https://github.com/maoueh/nugrant)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
+* [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
