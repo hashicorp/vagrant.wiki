@@ -7,6 +7,7 @@
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
+* [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
 * [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
 * [vagrant-librarian](https://github.com/thegcat/vagrant-librarian)
 * [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
