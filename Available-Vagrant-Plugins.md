@@ -3,6 +3,7 @@
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
+* [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
