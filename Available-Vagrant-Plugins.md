@@ -1,6 +1,6 @@
-* [berkshelf-vagrant](https://github.com/RiotGames/berkshelf-vagrant)
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
+* [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
