@@ -3,6 +3,7 @@
 * [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
+* [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
