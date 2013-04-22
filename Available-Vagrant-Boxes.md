@@ -1,5 +1,7 @@
 ## Official Boxes
 
+Note: to understand the different Ubuntu version names, check out [Ubuntu's official releases page](http://releases.ubuntu.com/).
+
 ### Ubuntu Lucid 32 Bit
 
 [http://files.vagrantup.com/lucid32.box](http://files.vagrantup.com/lucid32.box)
