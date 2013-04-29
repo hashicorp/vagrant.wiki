@@ -5,6 +5,7 @@
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
+* [vagrant-exec](https://github.com/p0deje/vagrant-exec)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
