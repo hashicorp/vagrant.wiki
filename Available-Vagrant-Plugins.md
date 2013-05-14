@@ -28,3 +28,4 @@
 * [nugrant](https://github.com/maoueh/nugrant)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
+* [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
