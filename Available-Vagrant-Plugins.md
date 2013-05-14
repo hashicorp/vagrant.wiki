@@ -29,3 +29,4 @@
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
 * [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
+* [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
