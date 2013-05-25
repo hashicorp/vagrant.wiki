@@ -18,6 +18,7 @@ Note: to understand the different Ubuntu version names, check out [Ubuntu's offi
 ### Ubuntu Precise 64 Bit
 
 [http://files.vagrantup.com/precise64.box](http://files.vagrantup.com/precise64.box) (VirtualBox)
+
 [http://files.vagrantup.com/precise64_vmware_fusion.box](http://files.vagrantup.com/precise64_vmware_fusion.box) (VMware Fusion)
 
 ## User Community Boxes
