@@ -11,7 +11,6 @@
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
 * [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
-* [vagrant-librarian](https://github.com/thegcat/vagrant-librarian)
 * [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
 * [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt)
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
