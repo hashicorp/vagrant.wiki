@@ -23,6 +23,7 @@
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
+* [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
 * [nugrant](https://github.com/maoueh/nugrant)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
