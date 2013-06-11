@@ -12,6 +12,7 @@
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
+* [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
 * [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
 * [vagrant-joyent](https://github.com/someara/vagrant-joyent)
 * [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
