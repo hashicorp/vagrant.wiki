@@ -21,6 +21,7 @@
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
+* [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
