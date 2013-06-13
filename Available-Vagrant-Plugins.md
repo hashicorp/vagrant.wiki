@@ -6,6 +6,7 @@
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher)
 * [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)
+* [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
