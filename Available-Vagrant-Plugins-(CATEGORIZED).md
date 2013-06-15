@@ -1,0 +1,52 @@
+## Chef
+
+* [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf)
+* [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher)
+* [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
+* [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
+
+## Providers
+
+* [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
+* [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
+* [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
+* [vagrant-joyent](https://github.com/someara/vagrant-joyent)
+* [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
+* [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt)
+* [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
+* [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
+
+## Provisioners
+
+* [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
+* [vagrant-salt](https://github.com/saltstack/salty-vagrant)
+* [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
+
+## Manage `/etc/hosts`
+
+* [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
+* [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
+* [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
+
+## Uncategorized
+
+* [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
+* [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
+* [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
+* [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)
+* [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
+* [vagrant-exec](https://github.com/p0deje/vagrant-exec)
+* [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
+* [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
+* [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
+* [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
+* [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
+* [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
+* [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
+* [vagrant-rsync](https://github.com/cromulus/vagrant-rsync)
+* [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
+* [vagrant-snap](https://github.com/t9md/vagrant-snap)
+* [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
+* [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
+* [nugrant](https://github.com/maoueh/nugrant)
+* [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
