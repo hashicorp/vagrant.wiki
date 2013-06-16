@@ -35,6 +35,7 @@
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
+* [vagrant-dns](https://github.com/BerlinVagrant/vagrant-dns)
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
