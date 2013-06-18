@@ -50,5 +50,6 @@
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
+* [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [nugrant](https://github.com/maoueh/nugrant)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
