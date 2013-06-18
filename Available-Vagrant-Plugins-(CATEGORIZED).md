@@ -1,3 +1,5 @@
+Based on the original list at https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Plugins
+
 ## Chef
 
 * [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf)
