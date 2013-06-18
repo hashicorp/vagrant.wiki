@@ -5,6 +5,12 @@
 * [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
 
+## Manage `/etc/hosts`
+
+* [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
+* [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
+* [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
+
 ## Providers
 
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
@@ -15,18 +21,13 @@
 * [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt)
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
+* [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
 
 ## Provisioners
 
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
-
-## Manage `/etc/hosts`
-
-* [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
-* [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
-* [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
 
 ## Uncategorized
 
