@@ -42,6 +42,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
+* [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
 * [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
