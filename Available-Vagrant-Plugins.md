@@ -1,4 +1,4 @@
-Based on the original list at https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Plugins
+Based on the original list at https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Plugins-(OLD)
 
 ## Chef
 
