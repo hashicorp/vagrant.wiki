@@ -56,3 +56,4 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [nugrant](https://github.com/maoueh/nugrant)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
+* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
