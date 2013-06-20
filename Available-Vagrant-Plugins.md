@@ -24,6 +24,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
+* [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 
 ## Provisioners
 
@@ -58,3 +59,4 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [nugrant](https://github.com/maoueh/nugrant)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
+* [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
