@@ -7,8 +7,13 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
 
-## Manage `/etc/hosts`
 
+## Local Domain Resolution
+
+### `/etc/resolver` approach
+* [vagrant-dns](https://github.com/BerlinVagrant/vagrant-dns) (using [rubydns](http://www.codeotaku.com/projects/rubydns/index.en))
+
+### `/etc/hosts` approach
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
 * [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
