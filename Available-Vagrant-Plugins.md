@@ -40,6 +40,8 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 
 ## Uncategorized
 
+* [nugrant](https://github.com/maoueh/nugrant)
+* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
 * [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
@@ -54,6 +56,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
+* [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync)
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
@@ -61,7 +64,4 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
-* [nugrant](https://github.com/maoueh/nugrant)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
-* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
-* [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
