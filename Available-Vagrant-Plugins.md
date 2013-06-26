@@ -65,3 +65,5 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
+* [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
+* [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
