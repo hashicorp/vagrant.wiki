@@ -59,6 +59,8 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
 * [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
+* [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
+* [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf)
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync)
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
