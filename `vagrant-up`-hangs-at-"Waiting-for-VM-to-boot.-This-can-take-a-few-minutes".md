@@ -75,3 +75,5 @@ As long as the issues regarding this topic are not resolved, I intend to sum up 
     After this the vm can be started again by entering
 
         vagrant up 
+
+1. Set a publicly accessible DNS server permanently in your Host Machine's Network Settings, such as 8.8.8.8, 8.8.4.4, 4.2.2.2, etc.  One variant of this problem seen with CentOS guests is that they would hang while attempting to resolve things in DNS after suspend. That particular problem is caused by a stale resolv.conf having DNS servers from the previous bootup, and will not refresh until DHCP is renewed.  By having permanent DNS servers passed down to the Guest OS, it should work regardless of where the Host machine is when restarted.
