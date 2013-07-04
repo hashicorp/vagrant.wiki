@@ -45,7 +45,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
 * [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
-* [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)
+* [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier) -- caches packages for different managers like apt, yum
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
