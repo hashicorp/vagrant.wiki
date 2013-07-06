@@ -37,6 +37,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
+* [copy-my-conf](https://github.com/akshaymankar/copy_my_conf)
 
 ## Uncategorized
 
