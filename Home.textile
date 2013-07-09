@@ -1,5 +1,7 @@
 Welcome to the Vagrant wiki!
 
+Note that the vagrant gem is no longer current.  You should install vagrant using the installer provided at the vagrant website below.
+
 You can help the Vagrant project by using the software in favor of another non-free software. You may add this to the "contribute" page.
 
 "http://vagrantup.com":http://vagrantup.com
