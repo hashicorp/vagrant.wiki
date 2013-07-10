@@ -7,7 +7,6 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
 
-
 ## Local Domain Resolution
 
 ### `/etc/resolver` approach
@@ -44,11 +43,15 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [nugrant](https://github.com/maoueh/nugrant)
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
+* [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
 * [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
+* [vagrant-box-version](https://github.com/eddsteel/vagrant-box-version)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier) -- caches packages for different managers like apt, yum
+* [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber)
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec)
+* [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy)
