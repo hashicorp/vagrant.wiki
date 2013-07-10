@@ -69,6 +69,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync)
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
+* [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander)
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
