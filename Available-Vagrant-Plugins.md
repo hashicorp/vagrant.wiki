@@ -41,6 +41,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 
 ## Uncategorized
 
+* [bindler](https://github.com/fgrehm/bindler) -- "Bundler for vagrant"
 * [nugrant](https://github.com/maoueh/nugrant)
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
