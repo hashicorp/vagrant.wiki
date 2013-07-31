@@ -11,3 +11,4 @@ Pages:
 [[Available Vagrant Plugins]]
 [[Installing Vagrant from source]]
 [[Plugin development]]
+[[Vagrant Download Checksums]]
