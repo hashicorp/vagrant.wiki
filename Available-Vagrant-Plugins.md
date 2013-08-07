@@ -51,6 +51,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier) -- caches packages for different managers like apt, yum
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber)
+* [vagrant-camera](https://github.com/rainforestapp/vagrant-camera)
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec)
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
