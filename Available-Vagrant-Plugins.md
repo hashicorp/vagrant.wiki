@@ -6,6 +6,7 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher)
 * [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
+* [vagrant-ohai](https://github.com/avishai-ish-shalom/vagrant-ohai)
 
 ## Local Domain Resolution
 
