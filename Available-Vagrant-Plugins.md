@@ -1,5 +1,3 @@
-Based on the original list at https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Plugins-(OLD)
-
 ## Chef
 
 * [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf)
@@ -28,17 +26,18 @@ Based on the original list at https://github.com/mitchellh/vagrant/wiki/Availabl
 * [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
 * [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt)
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
+* [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
-* [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 
 ## Provisioners
 
+* [copy-my-conf](https://github.com/akshaymankar/copy_my_conf)
+* [rubber-ec2](https://github.com/rubber/rubber/wiki/Running-with-vagrant)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
-* [copy-my-conf](https://github.com/akshaymankar/copy_my_conf)
-* [rubber-ec2](https://github.com/rubber/rubber/wiki/Running-with-vagrant)
+
 
 ## Uncategorized
 
