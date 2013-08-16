@@ -37,7 +37,7 @@
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
-
+* [vocker](https://github.com/fgrehm/vocker)
 
 ## Uncategorized
 
@@ -56,6 +56,7 @@
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec)
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
+* [vagrant-global-status](https://github.com/fgrehm/vagrant-global-status)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy)
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
@@ -67,6 +68,7 @@
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
 * [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
+* [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine)
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf)
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
