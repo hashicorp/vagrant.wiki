@@ -20,7 +20,7 @@ As long as the issues regarding this topic are not resolved, I intend to sum up 
 - Edit the machine through the VBox gui and disable all network interfaces, but the first (NAT) one
 - Now start the guest through VBox gui
 - The boot process will take a long time, because it hangs on "Waiting for network interfaces (...)"
-- Login to the machine 
+- Login to the machine (My default pw/username was vagrant/vagrant) 
 - Remove issued dhcp leases
 
         $ sudo rm -Rf /var/lib/dhcp/*
