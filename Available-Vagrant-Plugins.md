@@ -46,7 +46,7 @@
 ## Uncategorized
 
 * [bindler](https://github.com/fgrehm/bindler) -- "Bundler for vagrant"
-* [nugrant](https://github.com/maoueh/nugrant)
+* [nugrant](https://github.com/maoueh/nugrant) -- "enhance Vagrantfile to allow user specific configuration values (from the `.vagrantuser` file)"
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
 * [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
@@ -55,32 +55,32 @@
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier) -- caches packages for different managers like apt, yum
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber)
-* [vagrant-camera](https://github.com/rainforestapp/vagrant-camera)
+* [vagrant-camera](https://github.com/rainforestapp/vagrant-camera) -- "Takes screenshots of your Vagrant VMs"
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
-* [vagrant-exec](https://github.com/p0deje/vagrant-exec)
+* [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-global-status](https://github.com/fgrehm/vagrant-global-status)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
-* [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy)
+* [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
 * [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
 * [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
-* [vagrant-notify](https://github.com/fgrehm/vagrant-notify)
-* [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage)
+* [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
+* [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
 * [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
-* [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine)
+* [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine) -- a single command for "vagrant destroy && vagrant up"
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf)
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
-* [vagrant-rsync](https://github.com/cromulus/vagrant-rsync)
+* [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
-* [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander)
+* [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
-* [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest)
+* [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
