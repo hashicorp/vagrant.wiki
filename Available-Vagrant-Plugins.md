@@ -6,6 +6,10 @@
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
 * [vagrant-ohai](https://github.com/avishai-ish-shalom/vagrant-ohai)
 
+## Puppet
+
+* [vagrant-librarian-puppet-plugin](https://github.com/mhahn/vagrant-librarian-puppet-plugin)
+
 ## Local Domain Resolution
 
 ### `/etc/resolver` approach
