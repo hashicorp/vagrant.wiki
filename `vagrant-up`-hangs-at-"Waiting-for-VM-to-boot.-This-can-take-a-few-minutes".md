@@ -9,7 +9,7 @@ As long as the issues regarding this topic are not resolved, I intend to sum up 
 - Power up a machine with one NAT and one Host-Only Network defined
 - Suspend the host machine (no matter if guest is suspended, haltet or even running)
 - Power up the host machine in another network environment
-- Now this issue occurs (vagrant up hands on waiting for vm to boot ...)
+- Now this issue occurs (vagrant up hangs on waiting for vm to boot ...)
 
 ### Resolve it
 - Power down the guest. 
