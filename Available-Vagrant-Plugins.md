@@ -65,6 +65,7 @@
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
+* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface
 * [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
