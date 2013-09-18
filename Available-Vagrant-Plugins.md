@@ -43,6 +43,7 @@
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
 * [vocker](https://github.com/fgrehm/vocker)
 * [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
+* [ventriloquist](https://github.com/fgrehm/ventriloquist)
 
 ## Uncategorized
 
