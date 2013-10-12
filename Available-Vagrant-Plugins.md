@@ -73,6 +73,7 @@
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
 * [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
+* [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
 * [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
