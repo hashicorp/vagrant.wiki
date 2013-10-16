@@ -34,6 +34,7 @@
 * [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
+* [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
 
 ## Provisioners
 
