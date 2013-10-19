@@ -88,6 +88,7 @@
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
 * [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
+* [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [vagrant-windows](https://github.com/BIAINC/vagrant-windows)
