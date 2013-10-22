@@ -21,6 +21,7 @@
 * [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
 * [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
+* [vagrant-hosts](https://github.com/adrienthebo/vagrant-hosts)
 
 ## Providers
 
