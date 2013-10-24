@@ -34,6 +34,7 @@
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
 * [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
+* [vagrant-parallels](https://github.com/yshahin/vagrant-parallels)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
 * [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
 
