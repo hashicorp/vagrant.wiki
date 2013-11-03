@@ -26,6 +26,7 @@
 ## Providers
 
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
+* [vagrant-cloudstack](https://github.com/klarna/vagrant-cloudstack)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
 * [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
 * [vagrant-joyent](https://github.com/someara/vagrant-joyent)
