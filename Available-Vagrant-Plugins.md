@@ -8,7 +8,7 @@
 
 ## Puppet
 
-* [vagrant-librarian-puppet-plugin](https://github.com/mhahn/vagrant-librarian-puppet-plugin)
+* [vagrant-librarian-puppet](https://github.com/mhahn/vagrant-librarian-puppet)
 
 ## Local Domain Resolution
 
