@@ -37,6 +37,7 @@
 * [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
 * [vagrant-parallels](https://github.com/yshahin/vagrant-parallels)
+* [vagrant-proxmox](https://github.com/telcat/vagrant-proxmox)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
 * [vagrant-softlayer](https://github.com/audiolize/vagrant-softlayer)
 * [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
