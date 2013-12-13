@@ -1,14 +1,20 @@
+(*) There are two distinct names for each one of the plugins:
+- rubygem name (used for installing plugin, via `$ vagrant plugin install rubygem-plugin-name`)
+- internal name (used in Vagrantfile, via Vagrant.has_plugin?('Internal_Plugin_Name') )
+
+The following list has both names in this order: rubygem name  (internal name)
+
 ## Chef
 
-* [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf)
-* [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher)
-* [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef)
-* [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus)
-* [vagrant-ohai](https://github.com/avishai-ish-shalom/vagrant-ohai)
+* [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf) (berkshelf)
+* [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher) (vagrant-butcher)
+* [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef) (vagrant-librarian-chef)
+* [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus) (vagrant-omnibus)
+* [vagrant-ohai](https://github.com/avishai-ish-shalom/vagrant-ohai) (vagrant-ohai)
 
 ## Puppet
 
-* [vagrant-librarian-puppet](https://github.com/mhahn/vagrant-librarian-puppet)
+* [vagrant-librarian-puppet](https://github.com/mhahn/vagrant-librarian-puppet) (vagrant-librarian-puppet)
 
 ## Local Domain Resolution
 
