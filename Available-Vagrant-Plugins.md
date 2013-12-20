@@ -19,7 +19,7 @@ The following list has both names in this order: rubygem name /internal name/
 ## Local Domain Resolution
 
 ### `/etc/resolver` approach
-* [vagrant-landrush](https://github.com/phinze/landrush) works for Guest and Host
+* [landrush](https://github.com/phinze/landrush) works for Guest and Host
 * [vagrant-dns](https://github.com/BerlinVagrant/vagrant-dns) (using [rubydns](http://www.codeotaku.com/projects/rubydns/index.en))
 * [vagrant-dnsmasq](https://github.com/mattes/vagrant-dnsmasq) (using [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html))
 
@@ -93,7 +93,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
 * [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine) -- a single command for "vagrant destroy && vagrant up"
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
-* [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf)
+* [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
 * [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
