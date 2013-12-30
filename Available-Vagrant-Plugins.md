@@ -1,4 +1,6 @@
-(*) Before Vagrant 1.4.2 there are two distinct names for each one of the plugins that you need to know:
+## Disclaimer
+
+Before Vagrant 1.4.2 there are two distinct names for each one of the plugins that you need to know:
 - rubygem name (used for installing plugin, via `$ vagrant plugin install rubygem-plugin-name`)
 - internal name (used in Vagrantfile, via `Vagrant.has_plugin?('Internal_Plugin_Name')` )
 
