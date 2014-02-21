@@ -55,7 +55,7 @@ The following list has both names in this order: rubygem name /internal name/
 ## Provisioners
 
 * [copy-my-conf](https://github.com/akshaymankar/copy_my_conf)
-* [rubber-ec2](https://github.com/rubber/rubber/wiki/Running-with-vagrant)
+* [rubber](https://github.com/rubber/rubber/wiki/Running-with-vagrant)
 * [vagrant-baseline](https://github.com/bltavares/vagrant-baseline)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant)
