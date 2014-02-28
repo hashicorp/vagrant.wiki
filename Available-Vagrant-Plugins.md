@@ -33,6 +33,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
 * [vagrant-hosts](https://github.com/adrienthebo/vagrant-hosts)
 
+
 ## Providers
 
 * [docker-provider](https://github.com/fgrehm/docker-provider)
@@ -113,3 +114,4 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
 * [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
+* [vagrant-flow](https://github.com/DemandCube/vagrant-flow) -- Published ansible inventory files for multiple hosts
