@@ -101,7 +101,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
-* [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp)
+* [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
 * [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
