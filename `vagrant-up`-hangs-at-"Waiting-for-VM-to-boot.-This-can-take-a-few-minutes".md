@@ -11,6 +11,9 @@ As long as the issues regarding this topic are not resolved, I intend to sum up 
 - Power up the host machine in another network environment
 - Now this issue occurs (vagrant up hangs on waiting for vm to boot ...)
 
+### Another way to reproduce issue
+- `config.ssh.private_key_path = "~/.ssh/id_rsa"`
+
 ### Resolve it
 - Power down the guest. 
 - Depending on the state of the guest, you probably will have to stop it by VBoxManage
