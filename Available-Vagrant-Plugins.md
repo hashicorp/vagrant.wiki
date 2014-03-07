@@ -13,6 +13,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf) /berkshelf/
 * [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher) /vagrant-butcher/
 * [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef) /vagrant-librarian-chef/
+* [vagrant-librarian-chef-nochef](https://github.com/emyl/vagrant-librarian-chef-nochef) /vagrant-librarian-chef-nochef/
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus) /vagrant-omnibus/
 * [vagrant-ohai](https://github.com/avishai-ish-shalom/vagrant-ohai) /vagrant-ohai/
 
