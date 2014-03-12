@@ -4,6 +4,12 @@ Clone the git repository out into any directory.
 
     git clone https://github.com/mitchellh/vagrant.git
 
+If you don't have it installed yet, you'll need bundler:
+
+    http://bundler.io/
+
+    (hint: sudo gem install bundler)
+
 Then, install the gem.
 
     bundle install
