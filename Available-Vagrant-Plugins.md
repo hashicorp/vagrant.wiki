@@ -39,6 +39,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 * [docker-provider](https://github.com/fgrehm/docker-provider)
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
+* [vagrant-brightbox](https://github.com/NeilW/vagrant-brightbox)
 * [vagrant-cloudstack](https://github.com/klarna/vagrant-cloudstack)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
 * [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
