@@ -42,6 +42,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-brightbox](https://github.com/NeilW/vagrant-brightbox)
 * [vagrant-cloudstack](https://github.com/klarna/vagrant-cloudstack)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
+* [vagrant-ganeti](https://github.com/osuosl/vagrant-plugin-ganeti)
 * [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
 * [vagrant-joyent](https://github.com/someara/vagrant-joyent)
 * [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
