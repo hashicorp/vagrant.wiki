@@ -40,6 +40,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 * [docker-provider](https://github.com/fgrehm/docker-provider)
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
+* [vagrant-azure](https://github.com/MSOpenTech/Vagrant-Azure)
 * [vagrant-brightbox](https://github.com/NeilW/vagrant-brightbox)
 * [vagrant-cloudstack](https://github.com/klarna/vagrant-cloudstack)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
@@ -56,6 +57,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
 * [vagrant-softlayer](https://github.com/audiolize/vagrant-softlayer)
 * [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
+* [vagrant-windows-hyperv](https://github.com/MSOpenTech/vagrant-windows-hyperv)
 
 ## Provisioners
 
