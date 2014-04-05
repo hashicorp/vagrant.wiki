@@ -64,16 +64,12 @@ The following list has both names in this order: rubygem name /internal name/
 * [copy-my-conf](https://github.com/akshaymankar/copy_my_conf)
 * [rubber](https://github.com/rubber/rubber/wiki/Running-with-vagrant)
 * [vagrant-baseline](https://github.com/bltavares/vagrant-baseline)
-* [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen)
-* [vagrant-salt](https://github.com/saltstack/salty-vagrant)
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
-* [vocker](https://github.com/fgrehm/vocker)
 * [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
 * [ventriloquist](https://github.com/fgrehm/ventriloquist)
 
 ## Uncategorized
 
-* [bindler](https://github.com/fgrehm/bindler) -- "Bundler for vagrant"
 * [nugrant](https://github.com/maoueh/nugrant) -- "enhance Vagrantfile to allow user specific configuration values (from the `.vagrantuser` file)"
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
@@ -88,7 +84,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
-* [vagrant-global-status](https://github.com/fgrehm/vagrant-global-status)
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
@@ -102,7 +97,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
-* [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler)
 * [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine) -- a single command for "vagrant destroy && vagrant up"
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
@@ -113,7 +107,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
-* [vagrant-snap](https://github.com/t9md/vagrant-snap)
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
@@ -121,3 +114,13 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
 * [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
+
+## Obsolete / Deprecated
+
+* [bindler](https://github.com/fgrehm/bindler) -- "Bundler for vagrant" (no longer maintained)
+* [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen) (deprecated)
+* [vagrant-global-status](https://github.com/fgrehm/vagrant-global-status) (integrated into Vagrant 1.6+)
+* [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler) (deprecated)
+* [vagrant-salt](https://github.com/saltstack/salty-vagrant) (integrated into Vagrant 1.3+)
+* [vagrant-snap](https://github.com/t9md/vagrant-snap) (does not work with Vagrant 1.0+)
+* [vocker](https://github.com/fgrehm/vocker) (integrated into Vagrant)
