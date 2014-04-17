@@ -38,7 +38,6 @@ The following list has both names in this order: rubygem name /internal name/
 
 ## Providers
 
-* [docker-provider](https://github.com/fgrehm/docker-provider)
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
 * [vagrant-azure](https://github.com/MSOpenTech/Vagrant-Azure)
 * [vagrant-brightbox](https://github.com/NeilW/vagrant-brightbox)
@@ -119,9 +118,10 @@ The following list has both names in this order: rubygem name /internal name/
 ## Obsolete / Deprecated
 
 * [bindler](https://github.com/fgrehm/bindler) -- "Bundler for vagrant" (no longer maintained)
+* [docker-provider](https://github.com/fgrehm/docker-provider) (integrated into Vagrant 1.6+)
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen) (deprecated)
 * [vagrant-global-status](https://github.com/fgrehm/vagrant-global-status) (integrated into Vagrant 1.6+)
 * [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler) (deprecated)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant) (integrated into Vagrant 1.3+)
 * [vagrant-snap](https://github.com/t9md/vagrant-snap) (does not work with Vagrant 1.0+)
-* [vocker](https://github.com/fgrehm/vocker) (integrated into Vagrant)
+* [vocker](https://github.com/fgrehm/vocker) (integrated into Vagrant 1.4+)
