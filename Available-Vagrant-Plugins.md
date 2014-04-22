@@ -24,7 +24,7 @@ The following list has both names in this order: rubygem name /internal name/
 ## Local Domain Resolution
 
 ### `/etc/resolver` approach
-* [landrush](https://github.com/phinze/landrush) works for Guest and Host
+* [landrush](https://github.com/phinze/landrush) works for Guest and Host (using [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html))
 * [vagrant-dns](https://github.com/BerlinVagrant/vagrant-dns) (using [rubydns](http://www.codeotaku.com/projects/rubydns/index.en))
 * [vagrant-dnsmasq](https://github.com/mattes/vagrant-dnsmasq) (using [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html))
 
