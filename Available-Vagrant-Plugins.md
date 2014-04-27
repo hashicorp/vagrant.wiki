@@ -84,6 +84,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
+* [vagrant-foodshow](https://github.com/express42/vagrant-foodshow) -- "Automatically create a NGROK tunnel to expose a local web server to the internet"
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
