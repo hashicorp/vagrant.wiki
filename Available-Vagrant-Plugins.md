@@ -51,6 +51,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
 * [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
+* [vagrant-openvz](https://github.com/abrooke/vagrant-openvz)
 * [vagrant-parallels](https://github.com/yshahin/vagrant-parallels)
 * [vagrant-proxmox](https://github.com/telcat/vagrant-proxmox)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
