@@ -1,4 +1,4 @@
-[![Latest Stable Version](http://img.shields.io/badge/is_wiki_editable-pretty_much-red.svg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+![Latest Stable Version](http://img.shields.io/badge/is_wiki_editable-pretty_much-red.svg)
 
 Welcome to the Vagrant wiki!
 
