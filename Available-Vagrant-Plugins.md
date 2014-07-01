@@ -20,6 +20,7 @@ The following list has both names in this order: rubygem name /internal name/
 ## Puppet
 
 * [vagrant-librarian-puppet](https://github.com/mhahn/vagrant-librarian-puppet) /vagrant-librarian-puppet/
+* [vagrant-puppet-install](https://github.com/petems/vagrant-puppet-install) /vagrant-puppet-install/
 
 ## Local Domain Resolution
 
