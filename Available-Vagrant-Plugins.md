@@ -112,6 +112,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
+* [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
