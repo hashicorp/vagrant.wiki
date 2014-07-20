@@ -118,6 +118,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
 * [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
+* [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta and VyOS guest support for Vagrant
 
 ## Obsolete / Deprecated
 
