@@ -51,9 +51,16 @@ As long as the issues regarding this topic are not resolved, I intend to sum up 
         $ sudo rm -Rf /var/lib/dhcp/*
         $ sudo /etc/init.d/networking restart
 
-    will SOMETIMES solve the problem. 
+    will SOMETIMES solve the problem.
+
  
     Some people also proposed to add the above line to /etc/r.local or similar. But in my experience, this will not finally solve the problem.
+
+    Here I found that why this problem appear. It case that you started the Firewall when booting, and SSH can't not connect to the box. So you should disabled the Firewall and try again. 
+        
+        $ sudo ufw disable
+     
+     This will disable ufw from you vagrant machine. Otherwise, you can just allow the port form the Firewall, not disable the Firewall. 
 
 1. Reboot using shell provisioner to fix network issues
 
