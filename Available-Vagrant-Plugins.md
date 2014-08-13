@@ -86,6 +86,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
+* [vagrant-faster](http://github.com/rdsubhas/vagrant-faster) -- Make VMs run faster by allocating more Memory/CPUs based on machine capacity
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-foodshow](https://github.com/express42/vagrant-foodshow) -- "Automatically create a NGROK tunnel to expose a local web server to the internet"
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
