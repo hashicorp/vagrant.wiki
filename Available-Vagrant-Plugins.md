@@ -105,6 +105,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine) -- a single command for "vagrant destroy && vagrant up"
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
+* [vagrant-pushbullet](https://github.com/brettswift/vagrant-pushbullet) -- [pushbullet](https://www.pushbullet.com/) Get notified when provisioning completes.
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
 * [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
