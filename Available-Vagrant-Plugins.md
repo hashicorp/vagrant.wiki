@@ -73,6 +73,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 ## Uncategorized
 
+* [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
 * [nugrant](https://github.com/maoueh/nugrant) -- "enhance Vagrantfile to allow user specific configuration values (from the `.vagrantuser` file)"
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
