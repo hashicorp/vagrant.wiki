@@ -1,0 +1,136 @@
+## Disclaimer
+
+Before Vagrant 1.4.2 there are two distinct names for each one of the plugins that you need to know:
+- rubygem name (used for installing plugin, via `$ vagrant plugin install rubygem-plugin-name`)
+- internal name (used in Vagrantfile, via `Vagrant.has_plugin?('Internal_Plugin_Name')` )
+
+With Vagrant 1.4.2 and later you just need to know the **rubygem name of the plugin** that will work either for `$ vagrant plugin install` and for `Vagrant.has_plugin?()`.
+
+The following list has both names in this order: rubygem name /internal name/
+
+## Chef
+
+* [vagrant-berkshelf](https://github.com/RiotGames/vagrant-berkshelf) /berkshelf/
+* [vagrant-butcher](https://github.com/cassianoleal/vagrant-butcher) /vagrant-butcher/
+* [vagrant-librarian-chef](https://github.com/jimmycuadra/vagrant-librarian-chef) /vagrant-librarian-chef/
+* [vagrant-librarian-chef-nochef](https://github.com/emyl/vagrant-librarian-chef-nochef) /vagrant-librarian-chef-nochef/
+* [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus) /vagrant-omnibus/
+* [vagrant-ohai](https://github.com/avishai-ish-shalom/vagrant-ohai) /vagrant-ohai/
+
+## Puppet
+
+* [vagrant-librarian-puppet](https://github.com/mhahn/vagrant-librarian-puppet) /vagrant-librarian-puppet/
+* [vagrant-puppet-install](https://github.com/petems/vagrant-puppet-install) /vagrant-puppet-install/
+
+## Local Domain Resolution
+
+### `/etc/resolver` approach
+* [landrush](https://github.com/phinze/landrush) works for Guest and Host (using [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html))
+* [vagrant-dns](https://github.com/BerlinVagrant/vagrant-dns) (using [rubydns](http://www.codeotaku.com/projects/rubydns/index.en))
+* [vagrant-dnsmasq](https://github.com/mattes/vagrant-dnsmasq) (using [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html))
+
+### `/etc/hosts` approach
+* [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
+* [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
+* [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
+* [vagrant-hosts](https://github.com/adrienthebo/vagrant-hosts)
+* [vagrant-flow](https://github.com/DemandCube/vagrant-flow) -- A seamless development to production workflow with Ansible - Published ansible inventory files for multiple hosts, does local domain resolution too
+
+
+## Providers
+
+* [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
+* [vagrant-azure](https://github.com/MSOpenTech/Vagrant-Azure)
+* [vagrant-brightbox](https://github.com/NeilW/vagrant-brightbox)
+* [vagrant-cloudstack](https://github.com/klarna/vagrant-cloudstack)
+* [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
+* [vagrant-ganeti](https://github.com/osuosl/vagrant-plugin-ganeti)
+* [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
+* [vagrant-joyent](https://github.com/someara/vagrant-joyent)
+* [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
+* [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt)
+* [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
+* [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
+* [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
+* [vagrant-openstack-provider](https://github.com/ggiamarchi/vagrant-openstack-provider) (alternative)
+* [vagrant-openvz](https://github.com/abrooke/vagrant-openvz)
+* [vagrant-parallels](https://github.com/Parallels/vagrant-parallels)
+* [vagrant-proxmox](https://github.com/telcat/vagrant-proxmox)
+* [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
+* [vagrant-softlayer](https://github.com/audiolize/vagrant-softlayer)
+* [vagrant-vcloud] (https://github.com/frapposelli/vagrant-vcloud)
+* [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
+* [vagrant-windows-hyperv](https://github.com/MSOpenTech/vagrant-windows-hyperv)
+
+## Provisioners
+
+* [copy-my-conf](https://github.com/akshaymankar/copy_my_conf)
+* [rubber](https://github.com/rubber/rubber/wiki/Running-with-vagrant)
+* [vagrant-baseline](https://github.com/bltavares/vagrant-baseline)
+* [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
+* [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
+* [ventriloquist](https://github.com/fgrehm/ventriloquist)
+
+## Uncategorized
+
+* [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
+* [nugrant](https://github.com/maoueh/nugrant) -- "enhance Vagrantfile to allow user specific configuration values (from the `.vagrantuser` file)"
+* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
+* [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
+* [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
+* [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
+* [vagrant-box-version](https://github.com/eddsteel/vagrant-box-version)
+* [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
+* [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier) -- caches packages for different managers like apt, yum
+* [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber)
+* [vagrant-camera](https://github.com/rainforestapp/vagrant-camera) -- "Takes screenshots of your Vagrant VMs"
+* [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
+* [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
+* [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
+* [vagrant-faster](http://github.com/rdsubhas/vagrant-faster) -- Make VMs run faster by allocating more Memory/CPUs based on machine capacity
+* [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
+* [vagrant-foodshow](https://github.com/express42/vagrant-foodshow) -- "Automatically create a NGROK tunnel to expose a local web server to the internet"
+* [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
+* [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
+* [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
+* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface
+* [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
+* [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- convert boxes to work with different providers
+* [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
+* [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
+* [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
+* [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
+* [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
+* [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
+* [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
+* [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine) -- a single command for "vagrant destroy && vagrant up"
+* [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
+* [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
+* [vagrant-pushbullet](https://github.com/brettswift/vagrant-pushbullet) --  Get notified when provisioning completes on devices supported by [pushbullet.com](https://www.pushbullet.com/)
+* [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
+* [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
+* [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
+* [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
+* [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
+* [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
+* [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
+* [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
+* [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
+* [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
+* [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
+* [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
+* [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
+* [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
+* [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta and VyOS guest support for Vagrant
+
+## Obsolete / Deprecated
+
+* [bindler](https://github.com/fgrehm/bindler) -- "Bundler for vagrant" (no longer maintained)
+* [docker-provider](https://github.com/fgrehm/docker-provider) (integrated into Vagrant 1.6+)
+* [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen) (deprecated)
+* [vagrant-global-status](https://github.com/fgrehm/vagrant-global-status) (integrated into Vagrant 1.6+)
+* [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler) (deprecated)
+* [vagrant-salt](https://github.com/saltstack/salty-vagrant) (integrated into Vagrant 1.3+)
+* [vagrant-snap](https://github.com/t9md/vagrant-snap) (does not work with Vagrant 1.0+)
+* [vocker](https://github.com/fgrehm/vocker) (integrated into Vagrant 1.4+)
+* [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
