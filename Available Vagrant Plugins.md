@@ -71,6 +71,11 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
 * [ventriloquist](https://github.com/fgrehm/ventriloquist)
 
+## Shared Folders
+
+* [vagrant-nfs_guest](https://github.com/Learnosity/vagrant-nfs_guest)
+* [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
+
 ## Uncategorized
 
 * [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
@@ -119,7 +124,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
-* [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
 * [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta and VyOS guest support for Vagrant
 
