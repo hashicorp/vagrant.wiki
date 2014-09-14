@@ -73,7 +73,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 ## Shared Folders
 
-* [vagrant-nfs_guest](https://github.com/Learnosity/vagrant-nfs_guest)
+* [vagrant-nfs_guest](https://github.com/Learnosity/vagrant-nfs_guest) -- NFS support with Guest provides the export and the Host mounts it.
 * [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
 
 ## Uncategorized
