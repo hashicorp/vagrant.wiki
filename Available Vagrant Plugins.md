@@ -85,7 +85,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 ## Testing / BDD
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber) -- allow cucumber to work with VMs
-* [vagrant-serverspec](https://github.com/scalefactory/vagrant-cucumber) -- run serverspec in your VM as provision step
+* [vagrant-serverspec](https://github.com/jvoorhis/vagrant-serverspec) -- run serverspec in your VM as provision step
 
 ## Uncategorized
 
