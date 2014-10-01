@@ -83,6 +83,10 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path) -- creates an environment variable with the path to the project's root dir on your host machine
 
+## Testing / BDD
+* [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber) -- allow cucumber to work with VMs
+* [vagrant-serverspec](https://github.com/scalefactory/vagrant-cucumber) -- run serverspec in your VM as provision step
+
 ## Uncategorized
 
 * [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
@@ -94,7 +98,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-box-version](https://github.com/eddsteel/vagrant-box-version)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
 * [vagrant-cachier](https://github.com/fgrehm/vagrant-cachier) -- caches packages for different managers like apt, yum
-* [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber)
 * [vagrant-camera](https://github.com/rainforestapp/vagrant-camera) -- "Takes screenshots of your Vagrant VMs"
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
