@@ -76,6 +76,11 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-nfs_guest](https://github.com/Learnosity/vagrant-nfs_guest) -- NFS support with Guest provides the export and the Host mounts it.
 * [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
 
+## Host Interaction
+* [vagrant-host-shell](https://github.com/phinze/vagrant-host-shell) -- simple vagrant provisioner that executes commands on the host
+* [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
+* [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path) -- creates an environment variable with the path to the project's root dir on your host machine
+
 ## Uncategorized
 
 * [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
@@ -95,7 +100,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-faster](http://github.com/rdsubhas/vagrant-faster) -- Make VMs run faster by allocating more Memory/CPUs based on machine capacity
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-foodshow](https://github.com/express42/vagrant-foodshow) -- "Automatically create a NGROK tunnel to expose a local web server to the internet"
-* [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path)
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-junos](https://github.com/JNPRAutomate/vagrant-junos) -- control Junos-based guests, like Firefly Perimeter (vSRX)
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
@@ -105,7 +109,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
 * [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
-* [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
 * [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
