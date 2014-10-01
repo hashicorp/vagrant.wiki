@@ -87,11 +87,15 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber) -- allow cucumber to work with VMs
 * [vagrant-serverspec](https://github.com/jvoorhis/vagrant-serverspec) -- run serverspec in your VM as provision step
 
+## Snapshot
+* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
+* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface
+* [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
+
 ## Uncategorized
 
 * [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
 * [nugrant](https://github.com/maoueh/nugrant) -- "enhance Vagrantfile to allow user specific configuration values (from the `.vagrantuser` file)"
-* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
 * [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
 * [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
@@ -108,7 +112,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-junos](https://github.com/JNPRAutomate/vagrant-junos) -- control Junos-based guests, like Firefly Perimeter (vSRX)
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
-* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface
 * [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
 * [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- convert boxes to work with different providers
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
@@ -131,7 +134,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
-* [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 * [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
 * [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta and VyOS guest support for Vagrant
