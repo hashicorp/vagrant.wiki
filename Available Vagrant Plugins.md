@@ -134,7 +134,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
-* [vagrant-windows](https://github.com/WinRB/vagrant-windows) -- Windows guest support for Vagrant
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
 * [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta and VyOS guest support for Vagrant
 
@@ -145,6 +144,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-boxen](https://github.com/fgrehm/vagrant-boxen) (deprecated)
 * [vagrant-global-status](https://github.com/fgrehm/vagrant-global-status) (integrated into Vagrant 1.6+)
 * [vagrant-plugin-bundler](https://github.com/tknerr/vagrant-plugin-bundler) (deprecated)
+* [vagrant-windows](https://github.com/WinRB/vagrant-windows) (integrated into Vagrant 1.6+)
 * [vagrant-salt](https://github.com/saltstack/salty-vagrant) (integrated into Vagrant 1.3+)
 * [vagrant-snap](https://github.com/t9md/vagrant-snap) (does not work with Vagrant 1.0+)
 * [vocker](https://github.com/fgrehm/vocker) (integrated into Vagrant 1.4+)
