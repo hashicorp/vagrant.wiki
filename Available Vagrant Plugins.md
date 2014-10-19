@@ -82,6 +82,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-host-shell](https://github.com/phinze/vagrant-host-shell) -- simple vagrant provisioner that executes commands on the host
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path) -- creates an environment variable with the path to the project's root dir on your host machine
+* [vagrant-host-route](https://github.com/rtkwlf/vagrant-host-route) -- configures a network route on the host
 
 ## Testing / BDD
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber) -- allow cucumber to work with VMs
@@ -130,6 +131,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
+* [vagrant-software-bridge](https://github.com/rtkwlf/vagrant-software-bridge) -- configures a software bridge within a guest
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
