@@ -93,12 +93,16 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
 
+## Networking
+* [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
+* [vagrant-software-bridge](https://github.com/rtkwlf/vagrant-software-bridge) -- configures a software bridge within a guest
+* [vagrant-vlan](https://github.com/rtkwlf/vagrant-vlan) -- configures a VLAN within a guest
+
 ## Uncategorized
 
 * [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
 * [nugrant](https://github.com/maoueh/nugrant) -- "enhance Vagrantfile to allow user specific configuration values (from the `.vagrantuser` file)"
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
-* [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
 * [vagrant-box-updater](https://github.com/spil-ruslan/vagrant-box-updater)
 * [vagrant-box-version](https://github.com/eddsteel/vagrant-box-version)
 * [vagrant-bundler](https://github.com/mocoso/vagrant-bundler)
@@ -131,7 +135,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
-* [vagrant-software-bridge](https://github.com/rtkwlf/vagrant-software-bridge) -- configures a software bridge within a guest
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
 * [vagrant-triggers](https://github.com/emyl/vagrant-triggers) -- execute scripts on the host before and/or after Vagrant commands
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
