@@ -119,7 +119,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
 * [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
 * [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- convert boxes to work with different providers
-* [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql)
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
 * [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
 * [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
@@ -154,3 +153,4 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-snap](https://github.com/t9md/vagrant-snap) (does not work with Vagrant 1.0+)
 * [vocker](https://github.com/fgrehm/vocker) (integrated into Vagrant 1.4+)
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
+* [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql) -- no longer maintained, purpose not clear
