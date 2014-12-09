@@ -72,6 +72,8 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
 * [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
 * [ventriloquist](https://github.com/fgrehm/ventriloquist)
+* [vagrant-guest_ansible](https://github.com/vovimayhem/vagrant-guest_ansible)
+* [vagrant-ansible-local](https://github.com/jaugustin/vagrant-ansible-local)
 
 ## Shared Folders
 
