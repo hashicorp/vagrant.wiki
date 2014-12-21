@@ -68,12 +68,13 @@ The following list has both names in this order: rubygem name /internal name/
 
 * [copy-my-conf](https://github.com/akshaymankar/copy_my_conf)
 * [rubber](https://github.com/rubber/rubber/wiki/Running-with-vagrant)
-* [vagrant-baseline](https://github.com/bltavares/vagrant-baseline)
-* [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
-* [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
-* [ventriloquist](https://github.com/fgrehm/ventriloquist)
-* [vagrant-guest_ansible](https://github.com/vovimayhem/vagrant-guest_ansible)
 * [vagrant-ansible-local](https://github.com/jaugustin/vagrant-ansible-local)
+* [vagrant-baseline](https://github.com/bltavares/vagrant-baseline)
+* [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
+* [vagrant-guest_ansible](https://github.com/vovimayhem/vagrant-guest_ansible)
+* [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
+* [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
+* [ventriloquist](https://github.com/fgrehm/ventriloquist)
 
 ## Shared Folders
 
@@ -133,7 +134,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
 * [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
-* [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
 * [vagrant-s3auth](https://github.com/WhoopInc/vagrant-s3auth) -- "Private, versioned Vagrant boxes hosted on Amazon S3."
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot)
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
