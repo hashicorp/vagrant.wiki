@@ -86,6 +86,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-notify](https://github.com/fgrehm/vagrant-notify) -- "redirects `notify-send` from guest to host machine"
 * [vagrant-host-path](https://github.com/MOZGIII/vagrant-host-path) -- creates an environment variable with the path to the project's root dir on your host machine
 * [vagrant-host-route](https://github.com/rtkwlf/vagrant-host-route) -- configures a network route on the host
+* [vagrant-guestip](https://github.com/mkuzmin/vagrant-guestip) -- displays IP address of a guest
 
 ## Testing / BDD
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber) -- allow cucumber to work with VMs
