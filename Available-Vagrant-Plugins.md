@@ -146,6 +146,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
 * [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta and VyOS guest support for Vagrant
 * [vagrant-winrm-s](https://github.com/cimpress-mcp/vagrant-winrm-s) -- Extends the `:winrm` communicator with sspinegotiate-based domain authentication.
+* [vagrant-scp](https://github.com/invernizzi/vagrant-scp) Scp files to host VMs
 
 ## Obsolete / Deprecated
 
