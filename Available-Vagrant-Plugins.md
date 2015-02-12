@@ -149,6 +149,9 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-winrm-s](https://github.com/cimpress-mcp/vagrant-winrm-s) -- Extends the `:winrm` communicator with sspinegotiate-based domain authentication.
 * [vagrant-scp](https://github.com/invernizzi/vagrant-scp) Scp files to host VMs
 
+## Other (related)
+* [vagrant-web](https://github.com/catedrasaes-umu/vagrantweb). Web application (written in php) to manage machines (nodes), virtual machines, boxes, configurations, etc. It is required that each machine runs [vagrant-node](https://github.com/fjsanpedro/vagrant-node).
+
 ## Obsolete / Deprecated
 
 * [bindler](https://github.com/fgrehm/bindler) -- "Bundler for vagrant" (no longer maintained)
