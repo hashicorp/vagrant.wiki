@@ -48,7 +48,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-google](https://github.com/mitchellh/vagrant-google)
 * [vagrant-hp](https://github.com/mohitsethi/vagrant-hp)
 * [vagrant-joyent](https://github.com/someara/vagrant-joyent)
-* [vagrant-kvm](https://github.com/adrahon/vagrant-kvm)
+* [vagrant-kvm](https://github.com/adrahon/vagrant-kvm) (This project is [dead](https://github.com/adrahon/vagrant-kvm/blob/master/README.md), please use vagrant-libvirt instead.)
 * [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt)
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
 * [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
