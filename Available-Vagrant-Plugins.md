@@ -150,6 +150,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-scp](https://github.com/invernizzi/vagrant-scp) Scp files to host VMs
 
 ## Other (related)
+* [oh-my-vagrant](https://github.com/purpleidea/oh-my-vagrant) An easy to manipulate development environment for using vagrant with puppet, docker and more!
 * [vagrant-web](https://github.com/catedrasaes-umu/vagrantweb). Web application (written in php) to manage machines (nodes), virtual machines, boxes, configurations, etc. It is required that each machine runs [vagrant-node](https://github.com/fjsanpedro/vagrant-node).
 
 ## Obsolete / Deprecated
