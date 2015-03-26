@@ -129,6 +129,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
 * [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
 * [vagrant-nuke](https://github.com/n00bworks/vagrant-nuke) -- remove all boxes listed under vagrant box list
+* [vagrant-orchestrate](https://github.com/Cimpress-MCP/vagrant-orchestrate) -- Cross platform deployment orchestration to existing servers using vagrant provisioners
 * [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
