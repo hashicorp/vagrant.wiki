@@ -75,7 +75,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-fabric](https://github.com/wutali/vagrant-fabric)
 * [vagrant-guest_ansible](https://github.com/vovimayhem/vagrant-guest_ansible)
 * [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
-* [vagrant-saltdeps(https://github.com/joshughes/vagrant-saltdeps) -- Pull in all your salt formula dependencies and merge all your test grain and pillar data! 
+* [vagrant-saltdeps](https://github.com/joshughes/vagrant-saltdeps) -- Pull in all your salt formula dependencies and merge all your test grain and pillar data! 
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
 * [ventriloquist](https://github.com/fgrehm/ventriloquist)
 
