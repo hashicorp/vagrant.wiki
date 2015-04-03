@@ -83,6 +83,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 * [vagrant-nfs_guest](https://github.com/Learnosity/vagrant-nfs_guest) -- NFS support with Guest provides the export and the Host mounts it.
 * [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
+* [vagrant-gatling-rsync](https://github.com/smerrill/vagrant-gatling-rsync) -- An rsync watcher for Vagrant 1.5.1+ that uses fewer host resources.
 
 ## Host Interaction
 * [vagrant-host-shell](https://github.com/phinze/vagrant-host-shell) -- simple vagrant provisioner that executes commands on the host
