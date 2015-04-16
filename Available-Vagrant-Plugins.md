@@ -21,6 +21,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 * [vagrant-librarian-puppet](https://github.com/mhahn/vagrant-librarian-puppet) /vagrant-librarian-puppet/
 * [vagrant-puppet-install](https://github.com/petems/vagrant-puppet-install) /vagrant-puppet-install/
+* [vagrant-r10k](https://github.com/jantman/vagrant-r10k) /vagrant-r10k/ -- Deploys puppet modules using [r10k](https://github.com/adrienthebo/r10k) from a Puppetfile.
 
 ## Local Domain Resolution
 
