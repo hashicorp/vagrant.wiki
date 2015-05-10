@@ -128,6 +128,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-junos](https://github.com/JNPRAutomate/vagrant-junos) -- control Junos-based guests, like Firefly Perimeter (vSRX)
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
+* [vagrant-mosh](https://github.com/p0deje/vagrant-mosh) -- connect to box using Mosh
 * [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
 * [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- convert boxes to work with different providers
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
