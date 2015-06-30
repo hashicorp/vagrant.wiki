@@ -38,6 +38,9 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-hosts](https://github.com/adrienthebo/vagrant-hosts)
 * [vagrant-flow](https://github.com/DemandCube/vagrant-flow) -- A seamless development to production workflow with Ansible - Published ansible inventory files for multiple hosts, does local domain resolution too
 
+## Guests
+
+* [vagrant-atomic](https://github.com/projectatomic/vagrant-atomic/)
 
 ## Providers
 
