@@ -114,6 +114,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 ## Uncategorized
 
+* [vagrant-registration](https://github.com/projectatomic/adb-vagrant-registration) -- registers your enterprise linux guests
 * [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
 * [nugrant](https://github.com/maoueh/nugrant) -- "enhance Vagrantfile to allow user specific configuration values (from the `.vagrantuser` file)"
 * [vagrant-apache2](https://github.com/Logaritmisk/vagrant-apache2)
