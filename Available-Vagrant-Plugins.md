@@ -67,6 +67,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-vcenter] (https://github.com/gosddc/vagrant-vcenter)
 * [vagrant-vcloud] (https://github.com/frapposelli/vagrant-vcloud)
 * [vagrant-vcloudair] (https://github.com/gosddc/vagrant-vcloudair)
+* [vagrant-vmware-appcatalyst](https://github.com/vmware/vagrant-vmware-appcatalyst)
 * [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
 * [vagrant-windows-hyperv](https://github.com/MSOpenTech/vagrant-windows-hyperv)
 
