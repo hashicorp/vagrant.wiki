@@ -9,7 +9,7 @@ If you don't have it installed yet, you'll need bundler ( http://bundler.io/ ):
     $ sudo gem install bundler
 
 Then, install the gem.
-
+    $ cd </path/to/your/vagrant/clone>
     $ bundle install
     $ sudo rake install
 
