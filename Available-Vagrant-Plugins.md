@@ -141,7 +141,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- convert boxes to work with different providers
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
 * [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
-* [vagrant-nuke](https://github.com/n00bworks/vagrant-nuke) -- remove all boxes listed under vagrant box list
+* [vagrant-nuke](https://github.com/muteldar/vagrant-nuke) -- remove all boxes listed under vagrant box list
 * [vagrant-orchestrate](https://github.com/Cimpress-MCP/vagrant-orchestrate) -- Cross platform deployment orchestration to existing servers using vagrant provisioners
 * [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
@@ -169,7 +169,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 ## Other (related)
 
-* [vagrant-status](https://github.com/n00bworks/vagrant-status) Powershell prompt modification that shows the basic status of Vagrant machines in the current directory
+* [vagrant-status](https://github.com/muteldar/vagrant-status) Powershell prompt modification that shows the basic status of Vagrant machines in the current directory
 * [oh-my-vagrant](https://github.com/purpleidea/oh-my-vagrant) An easy to manipulate development environment for using vagrant with puppet, docker and more!
 * [vagrant-web](https://github.com/catedrasaes-umu/vagrantweb). Web application (written in php) to manage machines (nodes), virtual machines, boxes, configurations, etc. It is required that each machine runs [vagrant-node](https://github.com/fjsanpedro/vagrant-node).
 
