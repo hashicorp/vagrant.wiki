@@ -38,6 +38,10 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-hosts](https://github.com/adrienthebo/vagrant-hosts)
 * [vagrant-flow](https://github.com/DemandCube/vagrant-flow) -- A seamless development to production workflow with Ansible - Published ansible inventory files for multiple hosts, does local domain resolution too
 
+### Registrar approach
+* [vagrant-dns-updater](https://github.com/blueicefield/vagrant-dns-updater) -- A Vagrant plugin that allows you to automatically configure a subdomain with the ip of your vagrant instance using your registrar API. Only the registrar OVH is supported for the moment.
+
+
 ## Guests
 
 * [vagrant-atomic](https://github.com/projectatomic/vagrant-atomic/)
