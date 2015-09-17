@@ -118,6 +118,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
 * [vagrant-software-bridge](https://github.com/rtkwlf/vagrant-software-bridge) -- configures a software bridge within a guest
 * [vagrant-vlan](https://github.com/rtkwlf/vagrant-vlan) -- configures a VLAN within a guest
+* [vagrant-vmware-dhcp](https://github.com/israelshirk/vagrant-vmware-dhcp) -- configures VMware's DHCP server to provide static IP addresses for guest VMs
 
 ## Uncategorized
 
