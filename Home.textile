@@ -1,14 +1,11 @@
 Welcome to the Vagrant wiki!
 
-Note that the `vagrant` gem on rubygems.org is not current and is no longer updated. You should install Vagrant using the installer provided at https://www.vagrantup.com/. You can download previous releases from https://releases.hashicorp.com/vagrant/.
-
-You can help the Vagrant project by using the software in favor of another non-free software. You may add this to the "contribute" page.
-
-"https://www.vagrantup.com":https://www.vagrantup.com
+Note that the `vagrant` gem on rubygems.org is not current and is no longer updated. You should install Vagrant using the installer provided at "www.vagrantup.com":https://www.vagrantup.com/. You can download previous releases from "releases.hashicorp.com":https://releases.hashicorp.com/vagrant/.
 
 Pages:
-[[Available Vagrant Boxes]]
-[[Available Vagrant Plugins]]
-[[Installing Vagrant from source]]
-[[Plugin development]]
-[[Vagrant Download Checksums]]
+
+- [[Available Vagrant Boxes]]
+- [[Available Vagrant Plugins]]
+- [[Installing Vagrant from source]]
+- [[Plugin development]]
+- [[Vagrant Download Checksums]]
