@@ -1,0 +1,1 @@
+- [Discover Vagrant boxes](https://atlas.hashicorp.com/discover)
