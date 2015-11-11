@@ -22,4 +22,4 @@ These are the only two recommended box sets.
 
 ## Community Boxes on Atlas
 
-The best place to find boxes from the user community is via HashiCorp's [https://atlas.hashicorp.com/discover](Atlas). Unless otherwise noted, these boxes are not supported by HashiCorp, so please use them at your own risk. Similar to GitHub, Atlas uses user namespaces for content in the form `<username>/<box>` (e.g. `hashicorp/precise64`). Just like GitHub is unable to support issues on a repository, HashiCorp is unable to provide support for other users' boxes on Atlas.
+The best place to find boxes from the user community is via HashiCorp's [Atlas](https://atlas.hashicorp.com/discover). Unless otherwise noted, these boxes are not supported by HashiCorp, so please use them at your own risk. Similar to GitHub, Atlas uses user namespaces for content in the form `<username>/<box>` (e.g. `hashicorp/precise64`). Just like GitHub is unable to support issues on a repository, HashiCorp is unable to provide support for other users' boxes on Atlas.
