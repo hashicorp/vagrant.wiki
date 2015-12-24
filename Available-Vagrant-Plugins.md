@@ -170,7 +170,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbinfo](https://github.com/miroswan/vbinfo) -- Vagrant plugin for outputing detailed VirtualBox information (Mac and Linux only)
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
-* [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta and VyOS guest support for Vagrant
+* [vagrant-vyos](https://github.com/higebu/vagrant-vyos) -- VyOS guest support for Vagrant
 * [vagrant-winrm-s](https://github.com/cimpress-mcp/vagrant-winrm-s) -- Extends the `:winrm` communicator with sspinegotiate-based domain authentication.
 * [vagrant-scp](https://github.com/invernizzi/vagrant-scp) Scp files to host VMs
 
@@ -193,3 +193,4 @@ The following list has both names in this order: rubygem name /internal name/
 * [vocker](https://github.com/fgrehm/vocker) (integrated into Vagrant 1.4+)
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql) -- no longer maintained, purpose not clear
+* [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta guest support for Vagrant
