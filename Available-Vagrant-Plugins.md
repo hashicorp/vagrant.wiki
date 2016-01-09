@@ -42,7 +42,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-dns-updater](https://github.com/blueicefield/vagrant-dns-updater) -- A Vagrant plugin that allows you to automatically configure a subdomain with the ip of your vagrant instance using your registrar API. Only the registrar OVH is supported for the moment.
 
 ### Route53
-* [vagrant-aws-dns](https://github.com/nasskach/vagrant-aws-dns) -- A vagrant plugin that allows you to set up route53 records.
+* [vagrant-aws-dns](https://github.com/nasskach/vagrant-aws-dns) -- A Vagrant plugin that allows you to set up route53 records for instances created using vagrant-aws provider.
 
 ## Guests
 
