@@ -112,11 +112,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber) -- allow cucumber to work with VMs
 * [vagrant-serverspec](https://github.com/jvoorhis/vagrant-serverspec) -- run serverspec in your VM as provision step
 
-## Snapshot
-* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support
-* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface
-* [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot)
-
 ## Networking
 * [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
 * [vagrant-software-bridge](https://github.com/rtkwlf/vagrant-software-bridge) -- configures a software bridge within a guest
@@ -197,3 +192,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql) -- no longer maintained, purpose not clear
 * [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta guest support for Vagrant
+* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (integrated into Vagrant 1.8+)
+* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface (integrated into Vagrant 1.8+)
+* [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot) (integrated into Vagrant 1.8+)
