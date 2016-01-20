@@ -118,6 +118,10 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-vlan](https://github.com/rtkwlf/vagrant-vlan) -- configures a VLAN within a guest
 * [vagrant-vmware-dhcp](https://github.com/israelshirk/vagrant-vmware-dhcp) -- configures VMware's DHCP server to provide static IP addresses for guest VMs
 
+## Snapshots
+* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (integrated into Vagrant 1.8+)
+* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface (integrated into Vagrant 1.8+)
+
 ## Uncategorized
 * [vagrant-remove-old-box-versions](https://github.com/swisnl/vagrant-remove-old-box-versions) -- Check your downloaded boxes and remove every box that is not the lastest downloaded version.
 * [vagrant-compose](https://github.com/fabriziopandini/vagrant-compose/) -- A Vagrant plugin that helps building complex multi-machine scenarios.
@@ -192,6 +196,4 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-rsync](https://github.com/cromulus/vagrant-rsync) -- "make it easy to rsync your shared folders" - for e.g. EC2 VMs
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql) -- no longer maintained, purpose not clear
 * [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta guest support for Vagrant
-* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (integrated into Vagrant 1.8+)
-* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface (integrated into Vagrant 1.8+)
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot) (integrated into Vagrant 1.8+)
