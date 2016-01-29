@@ -35,6 +35,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
 * [vagrant-hosts-provisioner](https://github.com/mdkholy/vagrant-hosts-provisioner) -- A Vagrant provisioner for managing the /etc/hosts file of the host and guest machines.
 * [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
+* [vagrant-multi-hostsupdater](https://github.com/SEEK-Jobs/vagrant-multi-hostsupdater)
 * [vagrant-hosts](https://github.com/adrienthebo/vagrant-hosts)
 * [vagrant-flow](https://github.com/DemandCube/vagrant-flow) -- A seamless development to production workflow with Ansible - Published ansible inventory files for multiple hosts, does local domain resolution too
 
