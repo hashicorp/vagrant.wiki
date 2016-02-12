@@ -48,6 +48,7 @@ The following list has both names in this order: rubygem name /internal name/
 ## Guests
 
 * [vagrant-atomic](https://github.com/projectatomic/vagrant-atomic/)
+* [vagrant-alpine](https://github.com/maier/vagrant-alpine) -- Vagrant plugin for [Alpine Linux](http://alpinelinux.org/) Guest.
 
 ## Providers
 
