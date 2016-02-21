@@ -49,6 +49,7 @@ The following list has both names in this order: rubygem name /internal name/
 
 * [vagrant-atomic](https://github.com/projectatomic/vagrant-atomic/)
 * [vagrant-alpine](https://github.com/maier/vagrant-alpine) -- Vagrant plugin for [Alpine Linux](http://alpinelinux.org/) Guest.
+* [vagrant-vyos](https://github.com/higebu/vagrant-vyos) -- VyOS guest support for Vagrant
 
 ## Providers
 
@@ -174,7 +175,6 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbinfo](https://github.com/miroswan/vbinfo) -- Vagrant plugin for outputing detailed VirtualBox information (Mac and Linux only)
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
-* [vagrant-vyos](https://github.com/higebu/vagrant-vyos) -- VyOS guest support for Vagrant
 * [vagrant-winrm-s](https://github.com/cimpress-mcp/vagrant-winrm-s) -- Extends the `:winrm` communicator with sspinegotiate-based domain authentication.
 * [vagrant-scp](https://github.com/invernizzi/vagrant-scp) Scp files to host VMs
 
