@@ -72,6 +72,7 @@ The following list has both names in this order: rubygem name /internal name/
 * [vagrant-parallels](https://github.com/Parallels/vagrant-parallels)
 * [vagrant-proxmox](https://github.com/telcat/vagrant-proxmox)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
+* [vagrant-skytap](https://github.com/skytap/vagrant-skytap)
 * [vagrant-softlayer](https://github.com/audiolize/vagrant-softlayer)
 * [vagrant-vcenter] (https://github.com/gosddc/vagrant-vcenter)
 * [vagrant-vcloud] (https://github.com/frapposelli/vagrant-vcloud)
