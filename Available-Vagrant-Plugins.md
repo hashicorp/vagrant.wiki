@@ -1,4 +1,4 @@
-## Disclaimer
+## Disclaimers
 
 Before Vagrant 1.4.2 there are two distinct names for each one of the plugins that you need to know:
 - rubygem name (used for installing plugin, via `$ vagrant plugin install rubygem-plugin-name`)
@@ -7,6 +7,8 @@ Before Vagrant 1.4.2 there are two distinct names for each one of the plugins th
 With Vagrant 1.4.2 and later you just need to know the **rubygem name of the plugin** that will work either for `$ vagrant plugin install` and for `Vagrant.has_plugin?()`.
 
 The following list has both names in this order: rubygem name /internal name/
+
+This page is part of a community wiki that can be edited by anyone. Plugins listed on this page are not "official" or supported in any way.
 
 ## Chef
 
