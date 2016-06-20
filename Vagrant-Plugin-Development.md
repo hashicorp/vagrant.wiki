@@ -1,1 +1,1 @@
-This page has moved to the [Vagrant plugin documentation](https://docs.vagrantup.com/v2/plugins/development-basics.html).
+This page has moved to the [Vagrant documentation for plugin development](https://www.vagrantup.com/docs/plugins/development-basics.html).
