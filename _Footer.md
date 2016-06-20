@@ -1,1 +1,1 @@
-[Website](https://www.vagrantup.com/) | [Documentation](https://docs.vagrantup.com/v2/) | [Discover Vagrant boxes](https://atlas.hashicorp.com/discover)
+[Website](https://www.vagrantup.com/) | [Discover Vagrant boxes](https://atlas.hashicorp.com/discover)
