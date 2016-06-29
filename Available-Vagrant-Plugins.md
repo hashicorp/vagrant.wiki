@@ -103,6 +103,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-gatling-rsync](https://github.com/smerrill/vagrant-gatling-rsync) -- An rsync watcher for Vagrant 1.5.1+ that uses fewer host resources.
 * [vagrant-nfs_guest](https://github.com/Learnosity/vagrant-nfs_guest) -- NFS support with Guest provides the export and the Host mounts it.
 * [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
+* [vagrant-bindfs] (https://github.com/gael-ian/vagrant-bindfs) -- Automate bindfs mount in guest (to work around NFS share permissions issues, for example)
 * [vagrant-winrm-syncedfolders] (https://github.com/Cimpress-MCP/vagrant-winrm-syncedfolders) -- WinRM folder synchronization using the native WinRM communicator.
 
 ## Host Interaction
