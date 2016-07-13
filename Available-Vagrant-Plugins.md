@@ -83,7 +83,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-vmware-appcatalyst](https://github.com/vmware/vagrant-vmware-appcatalyst)
 * [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
 * [vagrant-vultr](https://github.com/p0deje/vagrant-vultr)
-* [vagrant-windows-hyperv](https://github.com/MSOpenTech/vagrant-windows-hyperv)
+
 
 ## Provisioners
 
@@ -205,3 +205,4 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-mysql](https://github.com/Logaritmisk/vagrant-mysql) -- no longer maintained, purpose not clear
 * [vagrant-vyatta](https://github.com/higebu/vagrant-vyatta) -- Vyatta guest support for Vagrant
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot) (integrated into Vagrant 1.8+)
+* [vagrant-windows-hyperv](https://github.com/MSOpenTech/vagrant-windows-hyperv) -- Repository gone
