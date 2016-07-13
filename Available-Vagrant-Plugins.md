@@ -79,6 +79,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-vcenter] (https://github.com/gosddc/vagrant-vcenter)
 * [vagrant-vcloud] (https://github.com/frapposelli/vagrant-vcloud)
 * [vagrant-vcloudair] (https://github.com/gosddc/vagrant-vcloudair)
+* [vagrant-veertu] (https://veertu.com/knowledgebase/vagrant-beta-testing-instructions)
 * [vagrant-vmware-appcatalyst](https://github.com/vmware/vagrant-vmware-appcatalyst)
 * [vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere)
 * [vagrant-vultr](https://github.com/p0deje/vagrant-vultr)
