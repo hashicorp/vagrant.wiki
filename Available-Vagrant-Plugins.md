@@ -151,6 +151,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
 * [vagrant-foodshow](https://github.com/express42/vagrant-foodshow) -- "Automatically create a NGROK tunnel to expose a local web server to the internet"
 * [vagrant-git](https://github.com/Learnosity/vagrant-git) -- for checking out and updating git repos
+* [vagrant-git-sync] (https://github.com/jbornemann/vagrant-git-sync) -- For keeping Git-backed Vagrant configuration in-sync
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-invade](https://github.com/frgmt/vagrant-invade) -- generates a Vagrantfile outside a YAML configuration
 * [vagrant-junos](https://github.com/JNPRAutomate/vagrant-junos) -- control Junos-based guests, like Firefly Perimeter (vSRX)
