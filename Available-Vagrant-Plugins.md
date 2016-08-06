@@ -121,6 +121,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 ## Testing / BDD
 * [vagrant-cucumber](https://github.com/scalefactory/vagrant-cucumber) -- allow cucumber to work with VMs
 * [vagrant-serverspec](https://github.com/jvoorhis/vagrant-serverspec) -- run serverspec in your VM as provision step
+* [vagrant_spec](https://github.com/miroswan/vagrant_spec) -- serverspec testing designed for distributed / clustered systems
 
 ## Networking
 * [vagrant-auto_network](https://github.com/adrienthebo/vagrant-auto_network)
