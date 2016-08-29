@@ -169,7 +169,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
 * [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins) -- Lists active vagrant plugins (with descriptions).
 * [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine) -- a single command for "vagrant destroy && vagrant up"
-* [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
+* [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy) -- Proxy HTTP requests made by the Vagrant provisioner.
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
 * [vagrant-pushbullet](https://github.com/brettswift/vagrant-pushbullet) --  Get notified when provisioning completes on devices supported by [pushbullet.com](https://www.pushbullet.com/)
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
