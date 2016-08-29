@@ -178,7 +178,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-s3auth](https://github.com/WhoopInc/vagrant-s3auth) -- "Private, versioned Vagrant boxes hosted on Amazon S3."
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot) -- Take screenshots of your VM. Useful to debug your VM while booting.
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
-* [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage)
+* [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage) -- Creates and mounts a sparseimage for the guest system to share with the host (Only runs in OSX. Requires Vagrant v1.2+).
 * [vagrant-timezone](https://github.com/tmatilai/vagrant-timezone) -- configures the time zone of the guest
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
