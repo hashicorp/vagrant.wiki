@@ -181,7 +181,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot) -- Take screenshots of your VM. Useful to debug your VM while booting.
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage) -- Creates and mounts a sparseimage for the guest system to share with the host (Only runs in OSX. Requires Vagrant v1.2+).
-* [vagrant-timezone](https://github.com/tmatilai/vagrant-timezone) -- configures the time zone of the guest
+* [vagrant-timezone](https://github.com/tmatilai/vagrant-timezone) -- Configures the time zone of the guest (Only Linux and BSD supported. Requires Vagrant 1.2+).
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbinfo](https://github.com/miroswan/vbinfo) -- Vagrant plugin for outputing detailed VirtualBox information (Mac and Linux only)
