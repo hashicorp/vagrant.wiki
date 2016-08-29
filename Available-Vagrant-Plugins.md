@@ -172,7 +172,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy) -- Proxy HTTP requests made by the Vagrant provisioner.
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
 * [vagrant-pushbullet](https://github.com/brettswift/vagrant-pushbullet) --  Get notified when provisioning completes on devices supported by [pushbullet.com](https://www.pushbullet.com/)
-* [vagrant-rake](https://github.com/mitchellh/vagrant-rake)
+* [vagrant-rake](https://github.com/mitchellh/vagrant-rake) -- Allows rake tasks toi be executed on the host using the vagrant rake command alleviating the need to SSH into the VM.
 * [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
 * [vagrant-s3auth](https://github.com/WhoopInc/vagrant-s3auth) -- "Private, versioned Vagrant boxes hosted on Amazon S3."
