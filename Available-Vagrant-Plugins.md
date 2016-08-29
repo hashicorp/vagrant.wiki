@@ -172,10 +172,12 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy) -- Proxy HTTP requests made by the Vagrant provisioner.
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
 * [vagrant-pushbullet](https://github.com/brettswift/vagrant-pushbullet) --  Get notified when provisioning completes on devices supported by [pushbullet.com](https://www.pushbullet.com/)
+* [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification.
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake) -- Allows rake tasks toi be executed on the host using the vagrant rake command alleviating the need to SSH into the VM.
 * [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
 * [vagrant-s3auth](https://github.com/WhoopInc/vagrant-s3auth) -- "Private, versioned Vagrant boxes hosted on Amazon S3."
+* [vagrant-scp](https://github.com/invernizzi/vagrant-scp) -- SCP files to host VMs.
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot) -- Take screenshots of your VM. Useful to debug your VM while booting.
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage) -- Creates and mounts a sparseimage for the guest system to share with the host (Only runs in OSX. Requires Vagrant v1.2+).
@@ -183,9 +185,8 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbinfo](https://github.com/miroswan/vbinfo) -- Vagrant plugin for outputing detailed VirtualBox information (Mac and Linux only)
-* [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification
 * [vagrant-winrm-s](https://github.com/cimpress-mcp/vagrant-winrm-s) -- Extends the `:winrm` communicator with sspinegotiate-based domain authentication.
-* [vagrant-scp](https://github.com/invernizzi/vagrant-scp) Scp files to host VMs
+
 
 ## Other (related)
 
