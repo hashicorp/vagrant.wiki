@@ -160,9 +160,9 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
 * [vagrant-mosh](https://github.com/p0deje/vagrant-mosh) -- connect to box using Mosh
 * [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty) -- Allows you to use putty to ssh into VMs.
-* [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- convert boxes to work with different providers
-* [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
-* [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
+* [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- Convert boxes to work with different providers
+* [vagrant-node](https://github.com/fjsanpedro/vagrant-node) -- Allows you to control and manage a virtual environment remotely
+* [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster) -- Allows you to centrally control remote virtual environments.
 * [vagrant-nuke](https://github.com/muteldar/vagrant-nuke) -- remove all boxes listed under vagrant box list
 * [vagrant-orchestrate](https://github.com/Cimpress-MCP/vagrant-orchestrate) -- Cross platform deployment orchestration to existing servers using vagrant provisioners
 * [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
