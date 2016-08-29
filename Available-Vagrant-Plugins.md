@@ -167,7 +167,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-orchestrate](https://github.com/Cimpress-MCP/vagrant-orchestrate) -- Cross platform deployment orchestration to existing servers using vagrant provisioners
 * [vagrant-oscar](https://github.com/adrienthebo/oscar) -- "yaml based puppet multiple machine deployment"
 * [vagrant-persistent-storage](https://github.com/kusnier/vagrant-persistent-storage) -- "creates a persistent storage and attaches it to guest machine"
-* [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins)
+* [vagrant-plugins](https://github.com/dotless-de/vagrant-plugins) -- Lists active vagrant plugins (with descriptions).
 * [vagrant-pristine](https://github.com/fgrehm/vagrant-pristine) -- a single command for "vagrant destroy && vagrant up"
 * [vagrant-proxy](https://github.com/clintoncwolfe/vagrant-proxy)
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
