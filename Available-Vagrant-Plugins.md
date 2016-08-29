@@ -150,7 +150,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
 * [vagrant-faster](http://github.com/rdsubhas/vagrant-faster) -- Make VMs run faster by allocating more Memory/CPUs based on machine capacity
-* [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage)
+* [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage) -- Gets the authenticated url of a private box to download cloud storage. (Not yet compatible with Vagrant 1.1)
 * [vagrant-foodshow](https://github.com/express42/vagrant-foodshow) -- "Automatically create a NGROK tunnel to expose a local web server to the internet"
 * [vagrant-git](https://github.com/Learnosity/vagrant-git) -- for checking out and updating git repos
 * [vagrant-git-sync] (https://github.com/jbornemann/vagrant-git-sync) -- For keeping Git-backed Vagrant configuration in-sync
