@@ -159,7 +159,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-junos](https://github.com/JNPRAutomate/vagrant-junos) -- control Junos-based guests, like Firefly Perimeter (vSRX)
 * [vagrant-mongodb](https://github.com/smdahlen/vagrant-mongodb)
 * [vagrant-mosh](https://github.com/p0deje/vagrant-mosh) -- connect to box using Mosh
-* [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty)
+* [vagrant-multi-putty](https://github.com/nickryand/vagrant-multi-putty) -- Allows you to use putty to ssh into VMs.
 * [vagrant-mutate](https://github.com/sciurus/vagrant-mutate) -- convert boxes to work with different providers
 * [vagrant-node](https://github.com/fjsanpedro/vagrant-node)
 * [vagrant-nodemaster](https://github.com/fjsanpedro/vagrant-nodemaster)
