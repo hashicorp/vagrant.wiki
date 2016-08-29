@@ -130,7 +130,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-vmware-dhcp](https://github.com/israelshirk/vagrant-vmware-dhcp) -- configures VMware's DHCP server to provide static IP addresses for guest VMs
 
 ## Snapshots
-* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (integrated into Vagrant 1.8+)
+* [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (was integrated into Vagrant 1.8+ but has [issues](https://github.com/mitchellh/vagrant/issues/6752))
 * [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface (integrated into Vagrant 1.8+)
 
 ## Uncategorized
