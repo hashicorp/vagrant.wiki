@@ -1,3 +1,7 @@
+## Browsing Available Plugins
+
+To browse available plugins, run `gem list --remote vagrant-`.
+
 ## Disclaimers
 
 Before Vagrant 1.4.2 there are two distinct names for each one of the plugins that you need to know:
