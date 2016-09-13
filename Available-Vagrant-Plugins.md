@@ -179,7 +179,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification.
 * [vagrant-rake](https://github.com/mitchellh/vagrant-rake) -- Allows rake tasks toi be executed on the host using the vagrant rake command alleviating the need to SSH into the VM.
 * [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
-* [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host
+* [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- Replaces the default insecure SSH keys on vagrant VMs with a key unique to the VM host -- *Obsolete in Vagrant 1.7+*
 * [vagrant-s3auth](https://github.com/WhoopInc/vagrant-s3auth) -- "Private, versioned Vagrant boxes hosted on Amazon S3."
 * [vagrant-scp](https://github.com/invernizzi/vagrant-scp) -- SCP files to host VMs.
 * [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot) -- Take screenshots of your VM. Useful to debug your VM while booting.
