@@ -151,6 +151,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-camera](https://github.com/rainforestapp/vagrant-camera) -- "Takes screenshots of your Vagrant VMs"
 * [vagrant-clean](https://github.com/mspaulding06/vagrant-clean) -- Destroys all Vagrant resources
 * [vagrant-destroyer](https://github.com/canausa/vagrant-destroyer)
+* [vagrant-disksize](https://github.com/sprotheroe/vagrant-disksize) -- Resize disk for VirtualBox machines
 * [vagrant-exec](https://github.com/p0deje/vagrant-exec) -- an alternative to vagrant ssh + command execution
 * [vagrant-ec2setup](https://github.com/yalab/vagrant-ec2setup)
 * [vagrant-faster](http://github.com/rdsubhas/vagrant-faster) -- Make VMs run faster by allocating more Memory/CPUs based on machine capacity
