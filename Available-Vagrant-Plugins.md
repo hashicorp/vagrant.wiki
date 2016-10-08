@@ -79,6 +79,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-parallels](https://github.com/Parallels/vagrant-parallels)
 * [vagrant-proxmox](https://github.com/telcat/vagrant-proxmox)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
+* [vagrant-scaleway](https://github.com/kaorimatz/vagrant-scaleway)
 * [vagrant-skytap](https://github.com/skytap/vagrant-skytap)
 * [vagrant-softlayer](https://github.com/audiolize/vagrant-softlayer)
 * [vagrant-vcenter] (https://github.com/gosddc/vagrant-vcenter)
