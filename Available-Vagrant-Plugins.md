@@ -46,7 +46,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-flow](https://github.com/DemandCube/vagrant-flow) -- A seamless development to production workflow with Ansible - Published ansible inventory files for multiple hosts, does local domain resolution too
 
 ### Registrar approach
-* [vagrant-dns-updater](https://github.com/blueicefield/vagrant-dns-updater) -- A Vagrant plugin that allows you to automatically configure a subdomain with the ip of your vagrant instance using your registrar API. Only the registrar OVH is supported for the moment.
+* [vagrant-dns-updater](https://github.com/blueicefield/vagrant-dns-updater) -- A Vagrant plugin that allows you to automatically configure a subdomain with the IP of your vagrant instance using your registrar API. Only the registrar OVH is supported for the moment.
 
 ### Route53
 * [vagrant-aws-dns](https://github.com/nasskach/vagrant-aws-dns) -- A Vagrant plugin that allows you to set up route53 records for instances created using vagrant-aws provider.
@@ -133,13 +133,14 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-software-bridge](https://github.com/rtkwlf/vagrant-software-bridge) -- configures a software bridge within a guest
 * [vagrant-vlan](https://github.com/rtkwlf/vagrant-vlan) -- configures a VLAN within a guest
 * [vagrant-vmware-dhcp](https://github.com/israelshirk/vagrant-vmware-dhcp) -- configures VMware's DHCP server to provide static IP addresses for guest VMs
+* [vagrant-netinfo](https://github.com/vStone/vagrant-netinfo) -- displays forwarded ports for running machines.
 
 ## Snapshots
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (was integrated into Vagrant 1.8+ but has [issues](https://github.com/mitchellh/vagrant/issues/6752))
 * [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface (integrated into Vagrant 1.8+)
 
 ## Uncategorized
-* [vagrant-remove-old-box-versions](https://github.com/swisnl/vagrant-remove-old-box-versions) -- Check your downloaded boxes and remove every box that is not the lastest downloaded version.
+* [vagrant-remove-old-box-versions](https://github.com/swisnl/vagrant-remove-old-box-versions) -- Check your downloaded boxes and remove every box that is not the latest downloaded version.
 * [vagrant-compose](https://github.com/fabriziopandini/vagrant-compose/) -- A Vagrant plugin that helps building complex multi-machine scenarios.
 * [vagrant-registration](https://github.com/projectatomic/adb-vagrant-registration) -- registers your enterprise linux guests
 * [vagrant-env](http://github.com/gosuri/vagrant-env) -- loads environment variables from .env into ENV
@@ -179,7 +180,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-proxyconf](https://github.com/tmatilai/vagrant-proxyconf) -- Configures the VM to use proxies
 * [vagrant-pushbullet](https://github.com/brettswift/vagrant-pushbullet) --  Get notified when provisioning completes on devices supported by [pushbullet.com](https://www.pushbullet.com/)
 * [vagrant-pushover](https://github.com/tcnksm/vagrant-pushover) -- Add [pushover](https://pushover.net/) notification.
-* [vagrant-rake](https://github.com/mitchellh/vagrant-rake) -- Allows rake tasks toi be executed on the host using the vagrant rake command alleviating the need to SSH into the VM.
+* [vagrant-rake](https://github.com/mitchellh/vagrant-rake) -- Allows rake tasks to be executed on the host using the vagrant rake command alleviating the need to SSH into the VM.
 * [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
 * [vagrant-s3auth](https://github.com/WhoopInc/vagrant-s3auth) -- "Private, versioned Vagrant boxes hosted on Amazon S3."
 * [vagrant-scp](https://github.com/invernizzi/vagrant-scp) -- SCP files to host VMs.
@@ -189,7 +190,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-timezone](https://github.com/tmatilai/vagrant-timezone) -- Configures the time zone of the guest (Only Linux and BSD supported. Requires Vagrant 1.2+).
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
-* [vagrant-vbinfo](https://github.com/miroswan/vbinfo) -- Vagrant plugin for outputing detailed VirtualBox information (Mac and Linux only)
+* [vagrant-vbinfo](https://github.com/miroswan/vbinfo) -- Vagrant plugin for outputting detailed VirtualBox information (Mac and Linux only)
 * [vagrant-winrm-s](https://github.com/cimpress-mcp/vagrant-winrm-s) -- Extends the `:winrm` communicator with sspinegotiate-based domain authentication.
 
 
