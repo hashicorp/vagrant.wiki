@@ -61,6 +61,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 
 * [vagrant-aws](https://github.com/mitchellh/vagrant-aws)
 * [vagrant-azure](https://github.com/MSOpenTech/Vagrant-Azure)
+* [vagrant-bhyve](https://github.com/jesa7955/vagrant-bhyve)
 * [vagrant-brightbox](https://github.com/NeilW/vagrant-brightbox)
 * [vagrant-cloudstack](https://github.com/klarna/vagrant-cloudstack)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
