@@ -37,7 +37,6 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-dnsmasq](https://github.com/mattes/vagrant-dnsmasq) (using [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html))
 
 ### `/etc/hosts` approach
-* [vagrant-hostmaster](https://github.com/mosaicxm/vagrant-hostmaster)
 * [vagrant-hostmanager](https://github.com/smdahlen/vagrant-hostmanager)
 * [vagrant-hosts-provisioner](https://github.com/mdkholy/vagrant-hosts-provisioner) -- A Vagrant provisioner for managing the /etc/hosts file of the host and guest machines.
 * [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater)
