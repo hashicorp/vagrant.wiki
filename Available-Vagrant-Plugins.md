@@ -109,9 +109,9 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 
 * [vagrant-gatling-rsync](https://github.com/smerrill/vagrant-gatling-rsync) -- An rsync watcher for Vagrant 1.5.1+ that uses fewer host resources.
 * [vagrant-nfs_guest](https://github.com/Learnosity/vagrant-nfs_guest) -- "reverse" NFS support, where the guest provides the nfs daemon and the host is the client
-* [vagrant-winnfsd] (https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
-* [vagrant-bindfs] (https://github.com/gael-ian/vagrant-bindfs) -- Automate bindfs mount in guest (to work around NFS share permissions issues, for example)
-* [vagrant-winrm-syncedfolders] (https://github.com/Cimpress-MCP/vagrant-winrm-syncedfolders) -- WinRM folder synchronization using the native WinRM communicator.
+* [vagrant-winnfsd](https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
+* [vagrant-bindfs](https://github.com/gael-ian/vagrant-bindfs) -- Automate bindfs mount in guest (to work around NFS share permissions issues, for example)
+* [vagrant-winrm-syncedfolders](https://github.com/Cimpress-MCP/vagrant-winrm-syncedfolders) -- WinRM folder synchronization using the native WinRM communicator.
 
 ## Host Interaction
 * [vagrant-host-shell](https://github.com/phinze/vagrant-host-shell) -- simple vagrant provisioner that executes commands on the host
@@ -160,7 +160,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-fog-box-storage](https://github.com/natlownes/vagrant-fog-box-storage) -- Gets the authenticated url of a private box to download cloud storage. (Not yet compatible with Vagrant 1.1)
 * [vagrant-foodshow](https://github.com/express42/vagrant-foodshow) -- "Automatically create a NGROK tunnel to expose a local web server to the internet"
 * [vagrant-git](https://github.com/Learnosity/vagrant-git) -- for checking out and updating git repos
-* [vagrant-git-sync] (https://github.com/jbornemann/vagrant-git-sync) -- For keeping Git-backed Vagrant configuration in-sync
+* [vagrant-git-sync](https://github.com/jbornemann/vagrant-git-sync) -- For keeping Git-backed Vagrant configuration in-sync
 * [vagrant-httpproxy](https://github.com/juliandunn/vagrant-httpproxy) -- for offline Chef cookbook development
 * [vagrant-invade](https://github.com/frgmt/vagrant-invade) -- generates a Vagrantfile outside a YAML configuration
 * [vagrant-junos](https://github.com/JNPRAutomate/vagrant-junos) -- control Junos-based guests, like Firefly Perimeter (vSRX)
@@ -184,7 +184,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-rdp](https://github.com/tnayuki/vagrant-rdp) -- With this plugin, you can connect to windows VM by remote desktop connection.
 * [vagrant-s3auth](https://github.com/WhoopInc/vagrant-s3auth) -- "Private, versioned Vagrant boxes hosted on Amazon S3."
 * [vagrant-scp](https://github.com/invernizzi/vagrant-scp) -- SCP files to host VMs.
-* [vagrant-screenshot] (https://github.com/igorsobreira/vagrant-screenshot) -- Take screenshots of your VM. Useful to debug your VM while booting.
+* [vagrant-screenshot](https://github.com/igorsobreira/vagrant-screenshot) -- Take screenshots of your VM. Useful to debug your VM while booting.
 * [vagrant-shell-commander](https://github.com/fgimenez/vagrant-shell-commander) -- "Executes the given command on all the machines on multinode environments"
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage) -- Creates and mounts a sparseimage for the guest system to share with the host (Only runs in OSX. Requires Vagrant v1.2+).
 * [vagrant-timezone](https://github.com/tmatilai/vagrant-timezone) -- Configures the time zone of the guest (Only Linux and BSD supported. Requires Vagrant 1.2+).
