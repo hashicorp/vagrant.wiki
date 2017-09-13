@@ -189,6 +189,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-sparseimage](https://github.com/Learnosity/vagrant-sparseimage) -- Creates and mounts a sparseimage for the guest system to share with the host (Only runs in OSX. Requires Vagrant v1.2+).
 * [vagrant-sudo-rsync](https://github.com/typisttech/vagrant-sudo-rsync) -- Copy files from/to a Vagrant VM via `sudo rsync`
 * [vagrant-timezone](https://github.com/tmatilai/vagrant-timezone) -- Configures the time zone of the guest (Only Linux and BSD supported. Requires Vagrant 1.2+).
+* [vagrant-trellis-cert](https://github.com/TypistTech/vagrant-trellis-cert) -- Trust all Trellis self-signed certificates with single command.
 * [vagrant-unify](https://github.com/edtoon/vagrant-unify) -- rsync files from guest->host, host->guest, or Unison files for bidirectional sync
 * [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) -- automatically update VirtualBox guest additions if necessary
 * [vagrant-vbinfo](https://github.com/miroswan/vbinfo) -- Vagrant plugin for outputting detailed VirtualBox information (Mac and Linux only)
