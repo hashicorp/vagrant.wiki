@@ -139,7 +139,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 
 ## Snapshots
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (was integrated into Vagrant 1.8+ but has [issues](https://github.com/mitchellh/vagrant/issues/6752))
-* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox and VMWare through the same interface (integrated into Vagrant 1.8+)
+
 
 ## Uncategorized
 * [vagrant-remove-old-box-versions](https://github.com/swisnl/vagrant-remove-old-box-versions) -- Check your downloaded boxes and remove every box that is not the latest downloaded version.
@@ -221,3 +221,4 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-vbox-snapshot](https://github.com/dergachev/vagrant-vbox-snapshot) (integrated into Vagrant 1.8+)
 * [vagrant-windows-hyperv](https://github.com/MSOpenTech/vagrant-windows-hyperv) -- Repository gone
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- obsolete as of Vagrant 1.7+
+* [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox, VMWare and HyperV through the same interface (integrated into Vagrant 1.8+) -- no longer actively maintained now that vagrant supports this natively.
