@@ -22,6 +22,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-librarian-chef-nochef](https://github.com/emyl/vagrant-librarian-chef-nochef) /vagrant-librarian-chef-nochef/
 * [vagrant-omnibus](https://github.com/schisamo/vagrant-omnibus) /vagrant-omnibus/
 * [vagrant-ohai](https://github.com/avishai-ish-shalom/vagrant-ohai) /vagrant-ohai/
+* [vagrant-templated](https://github.com/afaundez/vagrant-templated) /vagrant-templated/ Init with custom Vagrantfile and Berksfile
 
 ## Puppet
 
