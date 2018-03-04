@@ -137,6 +137,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-vlan](https://github.com/rtkwlf/vagrant-vlan) -- configures a VLAN within a guest
 * [vagrant-vmware-dhcp](https://github.com/israelshirk/vagrant-vmware-dhcp) -- configures VMware's DHCP server to provide static IP addresses for guest VMs
 * [vagrant-netinfo](https://github.com/vStone/vagrant-netinfo) -- displays forwarded ports for running machines.
+* [vagrant-port-range](https://github.com/pr3sto/vagrant-port-range) -- mapping forwarded ports using range of host ports.
 
 ## Snapshots
 * [sahara](https://github.com/jedi4ever/sahara) -- snapshot support (was integrated into Vagrant 1.8+ but has [issues](https://github.com/mitchellh/vagrant/issues/6752))
