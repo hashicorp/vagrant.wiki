@@ -105,7 +105,6 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-reload](https://github.com/aidanns/vagrant-reload) -- "Reload a VM as a provisioning step."
 * [vagrant-saltdeps](https://github.com/joshughes/vagrant-saltdeps) -- Pull in all your salt formula dependencies and merge all your test grain and pillar data! 
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
-* [ventriloquist](https://github.com/fgrehm/ventriloquist)
 * [vagrant-docker-compose](https://github.com/leighmcculloch/vagrant-docker-compose)
 
 ## Shared Folders
@@ -224,3 +223,4 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-windows-hyperv](https://github.com/MSOpenTech/vagrant-windows-hyperv) -- Repository gone
 * [vagrant-rekey-ssh](https://github.com/virtuald/vagrant-rekey-ssh) -- obsolete as of Vagrant 1.7+
 * [vagrant-multiprovider-snap](https://github.com/scalefactory/vagrant-multiprovider-snap) -- snapshotting for Virtualbox, VMWare and HyperV through the same interface (integrated into Vagrant 1.8+) -- no longer actively maintained now that vagrant supports this natively.
+* [ventriloquist](https://github.com/fgrehm/ventriloquist) -- no longer mantained
