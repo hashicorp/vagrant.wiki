@@ -56,6 +56,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-atomic](https://github.com/projectatomic/vagrant-atomic/) -- Adds a Vagrant guest type for [Atomic Host](http://www.projectatomic.io/).
 * [vagrant-alpine](https://github.com/maier/vagrant-alpine) -- Vagrant plugin for [Alpine Linux](http://alpinelinux.org/) Guest.
 * [vagrant-vyos](https://github.com/higebu/vagrant-vyos) -- [VyOS](http://vyos.net/) guest support for Vagrant
+* [vagrant-guests-clearlinux](https://github.com/AntonioMeireles/vagrant-guests-clearlinux) -- Vagrant plugin for [Clear Linux](https://clearlinux.org).
 
 ## Providers
 
