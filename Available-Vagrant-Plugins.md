@@ -115,6 +115,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-winnfsd](https://github.com/GM-Alex/vagrant-winnfsd) -- NFS support for Windows hosts
 * [vagrant-bindfs](https://github.com/gael-ian/vagrant-bindfs) -- Automate bindfs mount in guest (to work around NFS share permissions issues, for example)
 * [vagrant-winrm-syncedfolders](https://github.com/Cimpress-MCP/vagrant-winrm-syncedfolders) -- WinRM folder synchronization using the native WinRM communicator.
+* [vagrant-sshfs](https://github.com/dustymabe/vagrant-sshfs) -- mounts folders from the Vagrant host into the Vagrant guest via SSHFS.
 
 ## Host Interaction
 * [vagrant-host-shell](https://github.com/phinze/vagrant-host-shell) -- simple vagrant provisioner that executes commands on the host
