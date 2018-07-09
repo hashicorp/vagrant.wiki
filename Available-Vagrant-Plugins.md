@@ -79,6 +79,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
 * [vagrant-openstack-provider](https://github.com/ggiamarchi/vagrant-openstack-provider)
 * [vagrant-openvz](https://github.com/abrooke/vagrant-openvz)
+* [vagrant-packet](https://github.com/jeefy/vagrant-packet)
 * [vagrant-parallels](https://github.com/Parallels/vagrant-parallels)
 * [vagrant-proxmox](https://github.com/telcat/vagrant-proxmox)
 * [vagrant-rackspace](https://github.com/mitchellh/vagrant-rackspace)
