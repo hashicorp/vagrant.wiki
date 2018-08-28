@@ -108,6 +108,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-saltdeps](https://github.com/joshughes/vagrant-saltdeps) -- Pull in all your salt formula dependencies and merge all your test grain and pillar data! 
 * [vagrant-sprinkle](https://github.com/jimmycuadra/vagrant-sprinkle)
 * [vagrant-docker-compose](https://github.com/leighmcculloch/vagrant-docker-compose)
+* [vagrant-cloudinit](https://github.com/jameskeane/vagrant-cloudinit)
 
 ## Shared Folders
 
