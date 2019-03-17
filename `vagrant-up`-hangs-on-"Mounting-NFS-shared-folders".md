@@ -11,4 +11,4 @@ for example, on Fedora you should add the vboxnetX interface and apply the inter
     #
     firewall-cmd --permanent \
                  --zone=internal \
-                  --add-service="nfs" --add-service="nfs3" --add-service=mountd --add-service=rpc-bind
+                 --add-service="nfs" --add-service="nfs3" --add-service=mountd --add-service=rpc-bind
