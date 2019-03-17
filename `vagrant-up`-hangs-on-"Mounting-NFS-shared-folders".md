@@ -9,4 +9,6 @@ for example, on Fedora you should add the vboxnetX interface and apply the inter
     #                                    ^    ^   ^    ^
     #                             this is the one you need
     #
-    firewall-cmd --permanent --zone=internal --add-service="nfs" --add-service="nfs3" --add-service=mountd --add-service=rpc-bind
+    firewall-cmd --permanent \
+                 --zone=internal \
+                  --add-service="nfs" --add-service="nfs3" --add-service=mountd --add-service=rpc-bind
