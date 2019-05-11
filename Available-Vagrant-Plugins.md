@@ -65,6 +65,7 @@ This page is part of a community wiki that can be edited by anyone. Plugins list
 * [vagrant-bhyve](https://github.com/jesa7955/vagrant-bhyve)
 * [vagrant-brightbox](https://github.com/NeilW/vagrant-brightbox)
 * [vagrant-cloudstack](https://github.com/klarna/vagrant-cloudstack)
+* [vagrant-cloudsigma](https://github.com/joaquinito01/vagrant-cloudsigma) (Requires CloudSigma account)
 * [vagrant-digitalocean](https://github.com/smdahlen/vagrant-digitalocean)
 * [vagrant-ganeti](https://github.com/osuosl/vagrant-plugin-ganeti)
 * [vagrant-google](https://github.com/mitchellh/vagrant-google)
