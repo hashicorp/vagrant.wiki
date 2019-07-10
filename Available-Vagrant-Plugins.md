@@ -12,7 +12,7 @@ With Vagrant 1.4.2 and later you just need to know the **rubygem name of the plu
 
 The following list has both names in this order: rubygem name /internal name/
 
-This page is part of a community wiki that can be edited by anyone. Plugins listed on this page are not "official" or supported in any way.
+Plugins listed on this page are not "official" or supported in any way. If there is a plugin you wish to add to this list, please open an issue on this repo and a maintainer will gladly add it to the list.
 
 ## Chef
 
