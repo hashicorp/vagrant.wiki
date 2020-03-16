@@ -75,7 +75,7 @@ Plugins listed on this page are not "official" or supported in any way. If there
 * [vagrant-linode](https://github.com/displague/vagrant-linode)
 * [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt)
 * [vagrant-lxc](https://github.com/fgrehm/vagrant-lxc)
-* [vagrant-lxd](https://gitlab.com/catalyst-it/vagrant-lxd)
+* [vagrant-lxd](https://gitlab.com/catalyst-it/devtools/vagrant-lxd)
 * [vagrant-managed-servers](https://github.com/tknerr/vagrant-managed-servers)
 * [vagrant-openstack](https://github.com/mat128/vagrant-openstack)
 * [vagrant-openstack-provider](https://github.com/ggiamarchi/vagrant-openstack-provider)
